@@ -1,0 +1,12 @@
+# Playwright
+test/node_modules/
+test/test-results/
+test/bao-cao/
+test/playwright-report/
+
+# Rác công cụ
+.wrangler/
+
+# Rác Windows
+Thumbs.db
+desktop.ini

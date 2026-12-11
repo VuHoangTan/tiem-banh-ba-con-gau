@@ -1,0 +1,47 @@
+# ═══════════════════════════════════════════════════════════════════
+# Tiệm Bánh Ba Con Gấu — robots.txt
+#
+# ⚠️ ĐANG Ở BẢN CHẶN. Google sẽ KHÔNG đem trang này vào kết quả tìm kiếm.
+#    Cố ý như vậy: trang mang tên, địa chỉ, số điện thoại và GIÁ THẬT của
+#    một tiệm đang kinh doanh, mà đơn khách đặt thì CHƯA về tới tiệm
+#    (`duongDanNhanDon` trong index.html còn rỗng).
+#
+# 👉 KHI NÀO MỞ: đủ cả ba điều kiện dưới đây, không thiếu cái nào —
+#    1. Chủ tiệm đã đồng ý bằng văn bản cho dùng tên/địa chỉ/số điện thoại
+#    2. Đơn đặt đã chạy về tiệm thật (đã cắm Apps Script, đã thử 3 đơn)
+#    3. Tiệm đã duyệt giá 25 món + phí giao  (đếm lại 04/12; trước ghi nhầm 28)
+#    4. ⚠️ THÊM 04/12 — ĐÃ MUA TÊN MIỀN VÀ THAY HẾT CHỮ `tenmien`.
+#       ✅ XONG 11/12 — đã thay hết 22 chỗ `https://tenmien/` thành
+#       `https://hoagtan-bacongau.pages.dev/` (index 8 · cưới 8 · sitemap 3 · robots 3).
+#       Kiểm lại: `grep -c "https://tenmien/" web/*.html web/*.xml web/*.txt` ra 0 hết.
+#       Chữ `tenmien` còn sót chỉ nằm trong GHI CHÚ như dòng này, không phải
+#       đường dẫn chạy thật — đừng hoảng khi grep trống chữ `tenmien` vẫn ra số.
+#       ⚠️ Nếu sau này MUA TÊN MIỀN RIÊNG thì phải thay 22 chỗ đó LẦN NỮA,
+#       từ `hoagtan-bacongau.pages.dev` sang tên miền mới.
+#    Rồi mới xoá 2 dòng `Disallow` bên dưới và bỏ dấu `#` ở khối MỞ.
+# ═══════════════════════════════════════════════════════════════════
+
+# ───── BẢN CHẶN (đang dùng) ─────
+User-agent: *
+Disallow: /
+
+
+# ───── BẢN MỞ (bỏ dấu # khi chính thức chạy) ─────
+# User-agent: *
+# Allow: /
+#
+# Sitemap: https://hoagtan-bacongau.pages.dev/sitemap.xml
+
+# ⚠️ Nhớ sửa `tenmien` ở dòng Sitemap thành tên miền thật.
+#    Tìm nhanh: gõ `data-sua-khi-len-mang` trong hai file HTML,
+#    còn ở đây thì tìm chữ `tenmien`.
+
+# ───────────────────────────────────────────────────────────────────
+# LƯU Ý QUAN TRỌNG — robots.txt KHÔNG PHẢI Ổ KHOÁ
+# Nó chỉ là lời đề nghị với bot tử tế. Bản thân file này ai cũng đọc
+# được ở https://hoagtan-bacongau.pages.dev/robots.txt, và bot xấu thì bỏ qua.
+# ⇒ TUYỆT ĐỐI không dựa vào nó để giấu file. Cách duy nhất an toàn là
+#   KHÔNG upload file đó lên: chỉ đẩy đúng thư mục `web\`, không bao
+#   giờ đẩy cả `D:\TiemBanhBaConGau\` (có `nhan-don\` chứa email cá
+#   nhân và `tai-lieu\` là ghi chú nội bộ).
+# ───────────────────────────────────────────────────────────────────

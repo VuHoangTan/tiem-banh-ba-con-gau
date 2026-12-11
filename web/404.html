@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Không tìm thấy trang · Ba Con Gấu</title>
+
+<!-- ══════════════════════════════════════════════════════════════
+     TRANG 404 — thêm 04/12.
+
+     Cloudflare Pages tự lấy đúng file tên `404.html` ở gốc thư mục làm
+     trang báo lỗi cho MỌI đường dẫn không có thật. Không phải khai báo
+     ở đâu cả, chỉ cần file nằm trong `web/` và tên y như vậy.
+
+     ⛔ MỌI LINK TRONG TRANG NÀY PHẢI BẮT ĐẦU BẰNG `/`.
+        Trang 404 được phục vụ NGAY TẠI đường dẫn khách gõ sai. Khách gõ
+        `tenmien/abc/xyz` thì link tương đối `index.html` sẽ trỏ thành
+        `tenmien/abc/index.html` — vẫn 404, khách kẹt luôn trong vòng lặp.
+        Đổi lại: mở file này bằng Chrome ở máy (file://) thì link `/` sẽ
+        chạy về ổ C:, bấm không ra gì. Đó là chuyện bình thường, ĐỪNG
+        "sửa" bằng cách bỏ dấu `/` đi.
+
+     ⚠️ Màu và font chép y `chinh-sach.html` để ba trang cùng một tông và
+        chế độ tối tự ăn theo.
+     ══════════════════════════════════════════════════════════════ -->
+
+<meta name="description" content="Đường dẫn này không có trên trang Tiệm Bánh Ba Con Gấu.">
+<meta name="robots" content="noindex">
+
+<meta name="theme-color" content="#F7F2E9" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#1E1611" media="(prefers-color-scheme: dark)">
+
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 120'%3E%3Crect width='120' height='120' rx='26' fill='%23F7F2E9'/%3E%3Cg fill='none' stroke='%238F5430' stroke-width='6'%3E%3Ccircle cx='28' cy='32' r='14'/%3E%3Ccircle cx='92' cy='32' r='14'/%3E%3Ccircle cx='60' cy='64' r='37'/%3E%3C/g%3E%3Cellipse cx='60' cy='79' rx='18' ry='13' fill='none' stroke='%238F5430' stroke-width='5'/%3E%3Cg fill='%238F5430'%3E%3Ccircle cx='47' cy='58' r='4'/%3E%3Ccircle cx='73' cy='58' r='4'/%3E%3Cellipse cx='60' cy='71' rx='6' ry='4.2'/%3E%3C/g%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600&family=Lora:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@400;500;600&display=swap">
+
+<style>
+:root{
+  --ms-nhanh:.17s;
+  --nhip-muot:cubic-bezier(.4,0,.2,1);
+
+  --cream:#F7F2E9;
+  --cream-2:#EFE6D7;
+  --card:#FFFFFF;
+  --line:#E3D8C6;
+  --ink:#2E2017;
+  --ink-soft:#6B5A4C;
+  --accent:#8F5430;
+  --accent-soft:#EDDED0;
+  --shadow:rgba(46,32,23,.09);
+  --radius:14px;
+  --font-display:"Playfair Display","Times New Roman",serif;
+  --font-body:"Lora","Times New Roman",serif;
+  --font-num:"Inter","Segoe UI",Roboto,system-ui,-apple-system,sans-serif;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --cream:#1E1611; --cream-2:#271D17; --card:#2B211A;
+    --line:#443529; --ink:#F3EADC; --ink-soft:#BBA791; --accent:#D89560;
+    --accent-soft:#4A3626; --shadow:rgba(0,0,0,.5); color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --cream:#1E1611; --cream-2:#271D17; --card:#2B211A;
+  --line:#443529; --ink:#F3EADC; --ink-soft:#BBA791; --accent:#D89560;
+  --accent-soft:#4A3626; --shadow:rgba(0,0,0,.5); color-scheme:dark;
+}
+
+*{box-sizing:border-box}
+html,body{height:100%}
+body{margin:0; background:var(--cream); color:var(--ink);
+     font-family:var(--font-body); font-size:18px; line-height:1.75;
+     display:flex; flex-direction:column}
+h1{font-family:var(--font-display); line-height:1.15; text-wrap:balance;
+   margin:0; font-weight:500; font-size:clamp(30px,6vw,44px)}
+p{margin:0}
+img,svg{max-width:100%}
+
+.wrap{width:100%; max-width:720px; margin-inline:auto;
+      padding-left:max(16px,env(safe-area-inset-left,0px));
+      padding-right:max(16px,env(safe-area-inset-right,0px))}
+
+.nav{background:var(--cream); border-bottom:1px solid var(--line);
+     padding-block:12px; padding-top:max(12px,env(safe-area-inset-top,0px))}
+.nav .wrap{display:flex; align-items:center}
+.logo{display:flex; align-items:center; gap:10px; text-decoration:none;
+      color:var(--ink); min-width:0}
+.logo svg{width:34px; height:34px; flex:0 0 auto; color:var(--accent)}
+.logo b{font-family:var(--font-display); font-size:20px; font-weight:600;
+        white-space:nowrap}
+
+main{flex:1; display:flex; align-items:center;
+     padding-block:48px; padding-bottom:max(48px,env(safe-area-inset-bottom,0px))}
+main .wrap{text-align:center}
+
+.so{font-family:var(--font-num); font-size:15px; font-weight:600;
+    letter-spacing:.18em; text-transform:uppercase; color:var(--accent);
+    margin-bottom:14px}
+.loi{margin-top:16px; font-size:17.5px; color:var(--ink-soft)}
+
+.gau{width:104px; height:104px; color:var(--accent); opacity:.85;
+     margin:0 auto 10px; display:block}
+
+/* ---- hai nút ---- */
+.nut-hang{margin-top:30px; display:flex; gap:12px; flex-wrap:wrap;
+          justify-content:center}
+.nut{display:inline-flex; align-items:center; justify-content:center;
+     min-height:48px; padding:0 22px; border-radius:999px;
+     font-family:var(--font-num); font-size:16px; font-weight:600;
+     text-decoration:none; border:1px solid var(--accent);
+     transition:background var(--ms-nhanh) var(--nhip-muot),
+                color var(--ms-nhanh) var(--nhip-muot)}
+.nut-chinh{background:var(--accent); color:var(--cream)}
+.nut-chinh:hover{background:var(--ink); border-color:var(--ink)}
+.nut-phu{background:transparent; color:var(--accent)}
+.nut-phu:hover{background:var(--accent-soft)}
+
+/* ---- đường dẫn khách gõ sai ---- */
+.duong-dan{margin-top:26px; font-family:var(--font-num); font-size:14px;
+           color:var(--ink-soft); overflow-wrap:anywhere}
+.duong-dan code{background:var(--cream-2); border:1px solid var(--line);
+                border-radius:7px; padding:3px 8px; display:inline-block;
+                max-width:100%; overflow-wrap:anywhere}
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="logo" href="/">
+      <svg viewBox="0 0 120 120" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="6">
+        <circle cx="28" cy="32" r="14"/><circle cx="92" cy="32" r="14"/>
+        <circle cx="60" cy="64" r="37"/>
+        <ellipse cx="60" cy="79" rx="18" ry="13" stroke-width="5"/>
+        <circle cx="47" cy="58" r="4" fill="currentColor" stroke="none"/>
+        <circle cx="73" cy="58" r="4" fill="currentColor" stroke="none"/>
+      </svg>
+      <b>Ba Con Gấu</b>
+    </a>
+  </div>
+</header>
+
+<main>
+  <div class="wrap">
+
+    <!-- Gấu ngủ gật: cùng nét vẽ với logo, chỉ nhắm mắt lại. -->
+    <svg class="gau" viewBox="0 0 120 120" aria-hidden="true"
+         fill="none" stroke="currentColor" stroke-width="6">
+      <circle cx="28" cy="32" r="14"/><circle cx="92" cy="32" r="14"/>
+      <circle cx="60" cy="64" r="37"/>
+      <ellipse cx="60" cy="79" rx="18" ry="13" stroke-width="5"/>
+      <path d="M41 58c2.5-3 7.5-3 10 0" stroke-width="5" stroke-linecap="round"/>
+      <path d="M69 58c2.5-3 7.5-3 10 0" stroke-width="5" stroke-linecap="round"/>
+    </svg>
+
+    <p class="so">Lỗi 404</p>
+    <h1>Trang này không có trong tiệm</h1>
+    <p class="loi">Có thể đường dẫn gõ nhầm một chữ, hoặc trang đã được dọn đi.
+       Mời anh chị quay về xem bảng bánh.</p>
+
+    <div class="nut-hang">
+      <a class="nut nut-chinh" href="/">Về trang chủ</a>
+      <a class="nut nut-phu" href="/bacongau-cuoi">Trang trí tiệc cưới</a>
+    </div>
+
+    <p class="duong-dan" id="duong-dan" hidden></p>
+
+  </div>
+</main>
+
+<script>
+/* Hiện lại đúng đường dẫn khách vừa gõ, để khách tự soi ra chỗ gõ nhầm.
+   Dùng `textContent` chứ KHÔNG dán vào `innerHTML`: đường dẫn là thứ người
+   ngoài gõ vào, nhét thẳng vào HTML là mở cửa cho chèn mã. */
+(function () {
+  try {
+    var o = document.getElementById('duong-dan');
+    var d = location.pathname + location.search;
+    if (!o || !d || d === '/' || location.protocol === 'file:') return;
+    o.textContent = 'Đường dẫn vừa mở: ';
+    var ma = document.createElement('code');
+    ma.textContent = d;
+    o.appendChild(ma);
+    o.hidden = false;
+  } catch (e) { /* không hiện được thì thôi, phần còn lại của trang vẫn chạy */ }
+})();
+</script>
+
+</body>
+</html>

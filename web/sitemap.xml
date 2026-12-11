@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Tiệm Bánh Ba Con Gấu — danh sách trang gửi cho Google.
+
+  ⚠️ PHẢI SỬA `tenmien` THÀNH TÊN MIỀN THẬT trước khi nộp.
+     Sitemap bắt buộc dùng đường dẫn TUYỆT ĐỐI, để tương đối là Google
+     bỏ qua cả file. Tìm nhanh: gõ chữ `tenmien`.
+
+  Nộp ở đâu: search.google.com/search-console → Sitemaps → dán
+  https://hoagtan-bacongau.pages.dev/sitemap.xml
+
+  Thêm trang mới thì thêm một khối <url> y như dưới. Nhớ sửa <lastmod>
+  mỗi lần sửa nội dung trang — Google dùng nó để biết có cần ghé lại không.
+-->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+
+  <!-- Trang chủ: bảng bánh, giỏ hàng, đặt bánh, câu chuyện, ghé tiệm -->
+  <url>
+    <loc>https://hoagtan-bacongau.pages.dev/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+
+  <!-- Trang dịch vụ trang trí tiệc cưới
+
+       ⚠️ KHÔNG có đuôi `.html` ở đây là CỐ Ý. Cloudflare Pages tự cắt đuôi:
+       `/bacongau-cuoi.html` bị chuyển hướng 308 sang `/bacongau-cuoi`.
+       Khai báo thẳng bản đích thì Google khỏi phải đi qua một bước chuyển hướng.
+
+       ⛔ ĐỪNG bắt chước chỗ này mà bỏ `.html` trong CÁC LINK TRONG TRANG
+       (`href="bacongau-cuoi.html"` ở 2 file HTML). Bỏ ở đó là mở file bằng
+       Chrome ở máy sẽ CHẾT LINK, vì không có máy chủ nào cắt đuôi hộ. -->
+  <url>
+    <loc>https://hoagtan-bacongau.pages.dev/bacongau-cuoi</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+</urlset>

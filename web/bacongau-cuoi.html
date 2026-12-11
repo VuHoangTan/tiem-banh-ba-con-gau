@@ -1,0 +1,1523 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Trang trí tiệc cưới · Ba Con Gấu · Thủ Dầu Một</title>
+
+<!-- Thẻ chia sẻ + icon, thêm 27/11. Xem ghi chú dài ở `index.html`.
+     ⚠️ Mấy thẻ có `data-sua-khi-len-mang` đã viết sẵn dạng `https://hoagtan-bacongau.pages.dev/...`
+     (sửa 04/12), thay chữ `tenmien` một lượt là xong. ⛔ Đừng đổi về tương đối:
+     Zalo không ghép hộ, và thẻ tương đối sẽ bị sót lúc thay tên miền hàng loạt.
+     ⚠️ `/bacongau-cuoi` cố ý KHÔNG có đuôi `.html` — Pages cắt đuôi, để `.html`
+     là Google phải đi qua một bước chuyển hướng 308. -->
+<meta name="description" content="Cổng hoa, backdrop sân khấu, bàn gallery và bánh cưới nhiều tầng. Nhận trọn gói ở Thủ Dầu Một và lân cận, báo giá rõ trước khi làm.">
+<meta name="author" content="Tiệm Bánh Ba Con Gấu">
+
+<meta property="og:type" content="website">
+<meta property="og:locale" content="vi_VN">
+<meta property="og:site_name" content="Tiệm Bánh Ba Con Gấu">
+<meta property="og:title" content="Trang trí tiệc cưới trọn gói · Ba Con Gấu · Thủ Dầu Một">
+<meta property="og:description" content="Cổng hoa, backdrop sân khấu, bàn gallery, bánh cưới. Nhận ở Thủ Dầu Một và lân cận — xem gói và báo giá.">
+<meta property="og:image" content="https://hoagtan-bacongau.pages.dev/bacongau-img/hero-cuoi.jpg" data-sua-khi-len-mang>
+<meta property="og:image:alt" content="Sảnh tiệc cưới đã trang trí xong">
+<meta property="og:url" content="https://hoagtan-bacongau.pages.dev/bacongau-cuoi" data-sua-khi-len-mang>
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://hoagtan-bacongau.pages.dev/bacongau-cuoi" data-sua-khi-len-mang>
+
+<meta name="theme-color" content="#F7F2E9" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#1E1611" media="(prefers-color-scheme: dark)">
+
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 120'%3E%3Crect width='120' height='120' rx='26' fill='%23F7F2E9'/%3E%3Cg fill='none' stroke='%238F5430' stroke-width='6'%3E%3Ccircle cx='28' cy='32' r='14'/%3E%3Ccircle cx='92' cy='32' r='14'/%3E%3Ccircle cx='60' cy='64' r='37'/%3E%3C/g%3E%3Cellipse cx='60' cy='79' rx='18' ry='13' fill='none' stroke='%238F5430' stroke-width='5'/%3E%3Cg fill='%238F5430'%3E%3Ccircle cx='47' cy='58' r='4'/%3E%3Ccircle cx='73' cy='58' r='4'/%3E%3Cellipse cx='60' cy='71' rx='6' ry='4.2'/%3E%3C/g%3E%3C/svg%3E">
+<link rel="apple-touch-icon" href="bacongau-img/icon-180.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Lora:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@400;500;600;700&family=Caveat:wght@500;600&display=swap">
+<style>
+/* Layout: hero ảnh phủ kín, rồi ba nơi tổ chức, hạng mục, gói giá, quy trình, thư viện ảnh lọc được, form khảo sát */
+:root{
+  /* ---- NHỊP CHUYỂN ĐỘNG ---- (giống hệt trang chủ, để hai trang đi cùng một nhịp)
+     Ba thời lượng, ba đường cong, dùng lại khắp nơi. Trước đây mỗi chỗ một kiểu. */
+  --ms-nhanh:.17s;   /* đổi màu, viền, mấy thứ bấm vào là thấy ngay */
+  --ms-vua:.3s;      /* trượt, mở ra đóng vào */
+  --ms-cham:.62s;    /* hiện dần khi cuộn tới, ảnh phóng nhẹ */
+  --nhip-ra:cubic-bezier(.22,1,.36,1);     /* vào nhanh rồi phanh êm */
+  --nhip-muot:cubic-bezier(.4,0,.2,1);     /* đều hai đầu, hợp với đổi màu */
+  --nhip-nay:cubic-bezier(.34,1.5,.64,1);  /* vượt quá một chút rồi lùi về */
+
+  --cream:#F7F2E9;
+  --cream-2:#EFE6D7;
+  --card:#FFFFFF;
+  --line:#E3D8C6;
+  --ink:#2E2017;
+  --ink-soft:#6B5A4C;
+  --accent:#8F5430;
+  /* nhạt hơn một chút so với bản đầu, để chữ nâu accent trên nó đạt 4.5:1 */
+  --accent-soft:#EDDED0;
+  --gold:#C08A2E;
+  --heart:#B33B35;
+  --cocoa:#2A1A12;
+  --on-cocoa:#F7F2E9;
+  /* Chữ nằm TRÊN mác màu accent/heart. Chế độ sáng hai màu ấy đậm nên chữ phải gần
+     trắng; chế độ tối chúng hoá nhạt (cam/hồng phấn) nên chữ phải đổi thành nâu đậm,
+     không thì chữ trắng trên nền nhạt đọc không ra. */
+  --on-mac:#FFF8F0;
+  --xanh:#3C6349;
+  --shadow:rgba(46,32,23,.09);
+  --radius:14px;
+  --font-display:"Playfair Display","Times New Roman",serif;
+  --font-body:"Lora","Times New Roman",serif;
+  --font-hand:"Caveat","Segoe Script",cursive;
+  /* Chữ số dùng sans, giống trang chủ, để hai trang nhìn là một bộ. */
+  --font-num:"Inter","Segoe UI",Roboto,system-ui,-apple-system,sans-serif;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --cream:#1E1611; --cream-2:#271D17; --card:#2B211A;
+    --line:#443529; --ink:#F3EADC; --ink-soft:#BBA791; --accent:#D89560;
+    --accent-soft:#4A3626; --gold:#E0B254; --heart:#E8706A; --shadow:rgba(0,0,0,.5);
+    --on-mac:#2A1A12; --xanh:#7FBF93; color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --cream:#1E1611; --cream-2:#271D17; --card:#2B211A;
+  --line:#443529; --ink:#F3EADC; --ink-soft:#BBA791; --accent:#D89560;
+  --accent-soft:#4A3626; --gold:#E0B254; --heart:#E8706A; --shadow:rgba(0,0,0,.5);
+  --on-mac:#2A1A12; --xanh:#7FBF93; color-scheme:dark;
+}
+
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html{scroll-behavior:smooth}
+/* Trang chủ và trang Tiệc cưới là hai file riêng nên bấm qua lại là trình duyệt tải
+   lại từ đầu, nhìn giật một cái. Cho nội dung hiện lên bằng một nhịp mờ rất ngắn để
+   hai trang nối nhau cho êm. Không dùng fill-mode để lỡ hiệu ứng không chạy thì
+   trang vẫn hiện bình thường chứ không trắng xoá. */
+@keyframes vaoTrang{from{opacity:0}to{opacity:1}}
+body{animation:vaoTrang .18s ease-out}
+/* chừa đúng chiều cao thanh menu dính, để tiêu đề mục không bị che */
+[id]{scroll-margin-top:calc(var(--navh,74px) + 22px)}
+body{margin:0; background:var(--cream); color:var(--ink); font-family:var(--font-body); font-size:18px; line-height:1.7}
+h1,h2,h3,h4{font-family:var(--font-display); line-height:1.18; text-wrap:balance; margin:0; font-weight:500}
+p{margin:0}
+a{color:inherit}
+img,svg{max-width:100%}
+
+.wrap{
+  width:100%; max-width:1140px; margin-inline:auto;
+  padding-left:max(16px,env(safe-area-inset-left,0px));
+  padding-right:max(16px,env(safe-area-inset-right,0px));
+}
+.band{width:100%}
+.band--alt{background:var(--cream-2)}
+.section{padding-block:clamp(46px,6.5vw,80px)}
+.kicker{font-family:var(--font-body); font-size:13px; letter-spacing:.3em; text-transform:uppercase; color:var(--accent); display:block; margin-bottom:16px}
+.hand{font-family:var(--font-hand); font-size:29px; color:var(--accent); line-height:1}
+
+
+.strip{background:var(--cream); border-bottom:1px solid var(--line)}
+.strip .wrap{display:flex; flex-wrap:wrap; gap:4px 18px; align-items:center; justify-content:space-between; padding-block:9px; font-size:14px; color:var(--ink-soft); letter-spacing:.03em}
+.strip span{display:flex; align-items:center; gap:8px; min-width:0}
+.strip svg{width:15px; height:15px; flex:none; color:var(--accent)}
+.strip a{color:var(--accent); text-decoration:none; border-bottom:1px solid currentColor}
+
+/* ---------- nav dính ---------- */
+.nav{position:sticky; top:env(safe-area-inset-top,0px); z-index:50; background:var(--cream); border-bottom:1px solid var(--line); transition:box-shadow var(--ms-vua) var(--nhip-muot)}
+.nav.is-stuck{box-shadow:0 6px 22px var(--shadow)}
+/* ⚠️⛔ NGÂN SÁCH BỀ NGANG CỦA THANH LOGO — giống hệt `index.html`, đọc ghi chú
+   dài ở file đó. Tóm tắt: chỗ xếp chỉ có 1108px ở MỌI khổ màn. Đo 04/12 lúc
+   chưa sửa: logo 281 + menu 697 + nút 42 + giỏ 42 + con dấu 46 + 4 khe 18 =
+   **1180px ⇒ THIẾU 72px**, nên nút giỏ và con dấu bị hất xuống DÒNG HAI, thanh
+   cao 152px thay vì 88px. Tấn bắt lỗi này ở trang chủ 04/12; trang cưới dính y
+   hệt, chỉ là chưa ai mở ra nhìn. ⛔ Đừng nới `.wrap` quá 1140. */
+.nav .wrap{display:flex; align-items:center; gap:12px; flex-wrap:wrap; padding-block:16px; transition:padding var(--ms-vua) var(--nhip-muot)}
+.nav.is-stuck .wrap{padding-block:10px}
+.logo{display:flex; align-items:center; gap:10px; text-decoration:none; margin-right:auto}
+.logo>svg{width:34px; height:34px; flex:none}
+.logo-name{font-family:var(--font-display); font-style:italic; font-size:21px; font-weight:600; display:block; line-height:1.2}
+.logo-sub{font-size:11.5px; letter-spacing:.3em; text-transform:uppercase; color:var(--ink-soft); font-family:var(--font-body)}
+/* Khe 18 + chữ 15px tính theo ngân sách ghi ở `.nav .wrap`. ⛔ Phải GIỐNG HỆT
+   `index.html`: hai trang dùng chung thanh menu, lệch một px là nhảy chữ lúc
+   khách bấm qua lại giữa hai trang. */
+.menu{display:flex; gap:18px; list-style:none; margin:0; padding:0; flex-wrap:wrap}
+.menu a{text-decoration:none; font-size:15px; letter-spacing:.04em; color:var(--ink-soft); padding-block:4px; border-bottom:1px solid transparent}
+.menu a:hover{color:var(--accent); border-color:var(--accent)}
+/* Mục ứng với trang đang xem. Lề âm bù đúng phần đệm nên không làm xô thanh menu.
+   🪤⛔⭐⭐⭐ LỀ ÂM = VIÊN THUỐC PHÌNH RA NGOÀI Ô CỦA NÓ ⇒ NÓ **ĂN MẤT KHE**.
+   Khe nhìn thấy = khe thật − phần phình. ⛔ Phải GIỐNG HỆT `index.html` (bên đó
+   có ghi chú dài về cái bẫy này): phình 9px + `#menu-nav{margin-right:9px}`.
+   Ở trang này mục sáng luôn là `Tiệc cưới` (giữa menu) nên không chạm con dấu,
+   nhưng để lệch số với trang chủ là khách bấm qua lại thấy chữ nhảy. */
+.menu a[aria-current="page"]{
+  color:var(--accent); border-color:transparent; background:var(--accent-soft);
+  border-radius:999px; padding:5px 9px; margin:-5px -9px;
+}
+#menu-nav{margin-right:9px}
+.seal{width:46px; height:46px; border-radius:50%; background:var(--accent); display:grid; place-items:center; flex:none}
+.seal svg{width:29px; height:29px; color:var(--on-mac)}
+/* ⛔ Con dấu giấu ở mốc 880, KHÔNG theo mốc 1159 của menu ba gạch: menu gom
+   lại vì MENU dài, con dấu giấu đi vì THANH hết chỗ — hai lý do khác nhau.
+   Từ 881 đến 1159 thanh chỉ còn logo + 3 nút tròn, thừa chỗ cho con dấu. */
+@media (max-width:880px){ .seal{display:none} }
+.burger{display:none; width:42px; height:42px; flex:none; border-radius:50%; border:1px solid var(--line); background:transparent; color:var(--ink); cursor:pointer; place-items:center; padding:0}
+.burger svg{width:20px; height:20px}
+/* Lớp mờ sau menu — xem ghi chú dài ở `index.html`. */
+.nav-man{display:none}
+/* `<b>` trong thanh thông báo chỉ để đánh dấu khúc chữ giấu được khi màn hẹp. */
+.strip b{font-weight:inherit}
+.burger:hover{border-color:var(--accent); color:var(--accent)}
+
+/* nút giỏ: chỉ hiện khi khách đã bỏ bánh vào giỏ ở trang chủ */
+.bag{position:relative; width:42px; height:42px; flex:none; border-radius:50%; border:1px solid var(--line); background:transparent; color:var(--ink); cursor:pointer; display:grid; place-items:center; padding:0}
+.bag svg{width:20px; height:20px}
+.bag:hover{border-color:var(--accent); color:var(--accent)}
+.bag-n{position:absolute; top:-4px; right:-4px; min-width:20px; height:20px; padding:0 5px; border-radius:999px; background:var(--heart); color:var(--on-mac); font-size:13.5px; font-weight:600; display:grid; place-items:center; font-variant-numeric:tabular-nums}
+
+/* ---------- nút ---------- */
+.btn{
+  display:inline-flex; align-items:center; gap:9px; justify-content:center;
+  padding:13px 26px; border-radius:999px; border:1px solid transparent;
+  font-family:var(--font-body); font-size:16.5px; letter-spacing:.05em;
+  text-decoration:none; cursor:pointer; transition:background var(--ms-nhanh) var(--nhip-muot),color var(--ms-nhanh) var(--nhip-muot),border-color var(--ms-nhanh) var(--nhip-muot);
+}
+.btn--solid{background:var(--accent); color:var(--on-mac)}
+.btn--solid:hover{background:var(--ink); color:var(--cream)}
+.btn--line{border-color:var(--ink); color:var(--ink); background:transparent}
+.btn--line:hover{background:var(--ink); color:var(--cream)}
+.btn--cream{border-color:rgba(247,242,233,.45); color:var(--on-cocoa); background:transparent}
+.btn--cream:hover{background:var(--on-cocoa); color:var(--cocoa); border-color:var(--on-cocoa)}
+.btn--cream-solid{background:var(--on-cocoa); color:var(--cocoa)}
+.btn--cream-solid:hover{background:var(--accent); color:var(--on-mac)}
+.btn:focus-visible,a:focus-visible,button:focus-visible{outline:2px solid var(--accent); outline-offset:3px}
+
+/* ---------- hero ---------- */
+.chero{position:relative; background:var(--cocoa); color:var(--on-cocoa); overflow:hidden; display:grid; align-content:center; min-height:clamp(420px,62vh,600px)}
+.chero-bg{position:absolute; inset:0; width:100%; height:100%; object-fit:cover; display:block}
+.chero::after{content:""; position:absolute; inset:0; background:linear-gradient(180deg,rgba(32,19,12,.72) 0%,rgba(32,19,12,.5) 42%,rgba(32,19,12,.88) 100%)}
+.chero .wrap{position:relative; z-index:2; padding-block:clamp(30px,5vw,54px)}
+.h-eyebrow{text-align:center; font-size:12.5px; letter-spacing:.3em; text-transform:uppercase; color:rgba(247,242,233,.72)}
+.h-small{text-align:center; font-family:var(--font-display); font-size:clamp(15px,1.8vw,20px); letter-spacing:.58em; text-transform:uppercase; margin-top:12px; color:rgba(247,242,233,.88); text-indent:.58em}
+.h-word{font-family:var(--font-display); font-weight:700; text-align:center; margin:2px 0 0; font-size:clamp(60px,15vw,202px); line-height:.98; letter-spacing:.015em; color:var(--on-cocoa); text-shadow:0 6px 34px rgba(20,11,6,.5)}
+.h-script{display:block; font-style:italic; font-weight:500; margin-top:-.1em; font-size:clamp(30px,5.6vw,72px); line-height:1.1}
+.h-foot{display:grid; grid-template-columns:1fr auto; gap:18px clamp(20px,4vw,50px); align-items:end; margin-top:clamp(22px,3.4vw,40px)}
+.h-foot p{font-size:17px; color:rgba(247,242,233,.86); max-width:42ch; text-shadow:0 2px 12px rgba(20,11,6,.6)}
+.h-btns{display:flex; flex-wrap:wrap; gap:12px}
+
+/* ---------- đầu mục ---------- */
+.sec-head{display:flex; align-items:flex-end; justify-content:space-between; gap:18px; flex-wrap:wrap; margin-bottom:clamp(22px,3.2vw,34px)}
+.sec-head h2{font-size:clamp(28px,3.8vw,40px)}
+.sec-head h2 i{font-style:italic; color:var(--accent)}
+.sec-head .kicker{margin-bottom:8px}
+.sec-head .lead{font-size:17px; color:var(--ink-soft); margin-top:12px; max-width:56ch}
+.more{font-size:15.5px; letter-spacing:.06em; color:var(--accent); text-decoration:none; white-space:nowrap; border:0; border-bottom:1px solid currentColor; padding:0 0 2px; background:none; cursor:pointer; font-family:var(--font-body)}
+
+/* ---------- ba nơi tổ chức ---------- */
+.places{display:grid; grid-template-columns:repeat(3,1fr); gap:16px}
+.place{background:var(--card); border:1px solid var(--line); border-radius:var(--radius); overflow:hidden; display:flex; flex-direction:column; min-width:0}
+.place figure{margin:0; aspect-ratio:4/3; overflow:hidden; background:var(--cream-2)}
+.place img{width:100%; height:100%; object-fit:cover; display:block}
+.place-body{padding:20px 20px 22px; display:flex; flex-direction:column; gap:9px; flex:1}
+.place h3{font-size:21px; font-weight:600}
+.place p{font-size:16px; color:var(--ink-soft)}
+.place ul{margin:4px 0 0; padding-left:18px; font-size:15.5px; color:var(--ink-soft); display:grid; gap:4px}
+.place .warn{margin-top:auto; padding-top:12px; border-top:1px dashed var(--line); font-size:14.5px; color:var(--accent); display:flex; gap:8px; align-items:flex-start}
+.place .warn svg{width:16px; height:16px; flex:none; margin-top:3px}
+
+/* ---------- hạng mục ---------- */
+.items{display:grid; grid-template-columns:repeat(4,1fr); gap:12px}
+.cell{background:var(--card); border:1px solid var(--line); border-radius:var(--radius); padding:18px 16px; display:flex; gap:12px; align-items:flex-start; min-width:0}
+.cell svg{width:26px; height:26px; flex:none; color:var(--accent); margin-top:2px}
+.cell b{display:block; font-family:var(--font-display); font-size:17.5px; font-weight:600; line-height:1.25}
+.cell span{font-size:14.5px; color:var(--ink-soft); line-height:1.5}
+
+/* ---------- gói ---------- */
+/* ⚠️ ĐỪNG ĐỔI `stretch` NGƯỢC VỀ `start`. Tấn chốt 03/12 "Sửa đi" sau khi thấy
+   ba thẻ gói cao thấp lệch nhau. Đo trên trang thật: trong dải rộng ~950–1150px
+   thẻ giữa (`Trọn gói`) cao 618 còn hai thẻ bên 590 ⇒ lệch 28px, nhìn như rớt.
+   Lý do: chữ dài xuống hàng thêm một dòng ở thẻ giữa (sau khi tăng cỡ chữ +2px).
+   `stretch` KHÔNG hở khoảng trống dưới nút như lo ban đầu — đã thử thật trên
+   trang trước khi ghi: `.plan ul` có `flex:1` nên phần dư bị dòng gạch đầu dòng
+   nuốt hết, ba nút `Chọn gói này` thẳng hàng trong vòng 1px. */
+.plans{display:grid; grid-template-columns:repeat(3,1fr); gap:16px; align-items:stretch}
+.plan{background:var(--card); border:1px solid var(--line); border-radius:var(--radius); padding:26px 24px 24px; display:flex; flex-direction:column; gap:14px; min-width:0}
+.plan--pick{border-color:var(--accent); border-width:2px; position:relative}
+.plan--pick::before{content:"Khách chọn nhiều nhất"; position:absolute; top:-11px; left:24px; background:var(--accent); color:var(--on-mac); font-size:12.5px; letter-spacing:.12em; text-transform:uppercase; padding:3px 11px; border-radius:999px}
+.plan h3{font-size:23px; font-weight:600}
+.plan .from{font-size:13px; letter-spacing:.2em; text-transform:uppercase; color:var(--ink-soft)}
+.plan .cost{font-family:var(--font-num); font-size:30px; font-weight:600; letter-spacing:-.015em; font-variant-numeric:lining-nums tabular-nums; line-height:1.15}
+.plan ul{list-style:none; margin:4px 0 0; padding:0; display:grid; gap:9px; flex:1}
+.plan li{display:grid; grid-template-columns:auto 1fr; gap:9px; font-size:16px; color:var(--ink-soft); align-items:start}
+.plan li svg{width:16px; height:16px; margin-top:5px; color:var(--accent)}
+/* ⚠️ ĐỪNG HẠ `opacity` DÒNG NÀY XUỐNG LẠI. Trước để `.45`, đo ra tương phản chỉ
+   **2,49:1** ở nền tối và **2,03:1** ở nền sáng — dưới chuẩn đọc 4,5:1, mà đây lại
+   là dòng QUAN TRỌNG NHẤT với khách (nói cái gì KHÔNG có trong gói).
+   Nền SÁNG là chỗ khó nhất: `.62` mới được 2,80 · `.70` được 3,30 · `.78` được 3,92
+   — phải tới **`.85`** mới qua (sáng 4,59 · tối 5,30). Dấu hiệu "không có trong gói"
+   KHÔNG dựa vào chữ mờ nữa mà dựa vào ICON: dấu ✗ màu `--ink-soft` mờ hơn hẳn,
+   khác dấu ✓ màu `--accent` của các dòng có. */
+.plan li.off{opacity:.85}
+.plan li.off svg{color:var(--ink-soft); opacity:.6}
+
+/* ---------- quy trình ---------- */
+.steps{display:grid; grid-template-columns:repeat(5,1fr); gap:14px; counter-reset:s}
+.step{position:relative; padding-top:42px; min-width:0}
+.step::before{
+  counter-increment:s; content:counter(s,decimal-leading-zero);
+  position:absolute; top:0; left:0; width:32px; height:32px; border-radius:50%;
+  background:var(--accent-soft); color:var(--accent); display:grid; place-items:center;
+  font-family:var(--font-display); font-weight:600; font-size:15px;
+}
+.step::after{content:""; position:absolute; top:16px; left:40px; right:-14px; height:1px; background:var(--line)}
+.step:last-child::after{display:none}
+.step b{display:block; font-family:var(--font-display); font-size:18.5px; font-weight:600; margin-bottom:5px}
+.step span{font-size:15.5px; color:var(--ink-soft)}
+
+/* ---------- thư viện ảnh ---------- */
+.filters{display:flex; align-items:center; gap:10px 12px; flex-wrap:wrap; margin-bottom:18px}
+.flabel{font-size:12.5px; letter-spacing:.2em; text-transform:uppercase; color:var(--ink-soft); flex:none}
+.chip{font-family:var(--font-body); font-size:15px; padding:7px 15px; border-radius:999px; border:1px solid var(--line); background:transparent; color:var(--ink-soft); cursor:pointer; display:inline-flex; align-items:center; gap:7px; transition:background var(--ms-nhanh) var(--nhip-muot),color var(--ms-nhanh) var(--nhip-muot),border-color var(--ms-nhanh) var(--nhip-muot)}
+.chip:hover{border-color:var(--accent); color:var(--accent)}
+.chip[aria-pressed="true"]{background:var(--accent); border-color:var(--accent); color:var(--on-mac)}
+.chip .n{font-family:var(--font-num); font-size:13.5px; opacity:.75; font-variant-numeric:tabular-nums}
+.gal{display:grid; grid-template-columns:repeat(4,1fr); gap:12px}
+.shot{position:relative; border:0; padding:0; border-radius:var(--radius); overflow:hidden; cursor:pointer; background:var(--cream-2); aspect-ratio:4/3.4; min-width:0}
+.shot img{width:100%; height:100%; object-fit:cover; display:block; transition:transform var(--ms-vua) var(--nhip-ra)}
+.shot:hover img{transform:scale(1.05)}
+.shot figcaption{
+  position:absolute; left:0; right:0; bottom:0; padding:22px 14px 11px; text-align:left;
+  background:linear-gradient(180deg,transparent,rgba(32,19,12,.6) 45%,rgba(32,19,12,.9)); color:#F7F2E9;
+  font-family:var(--font-display); font-size:16px; font-weight:600;
+}
+.shot .kind{display:block; font-family:var(--font-body); font-size:13px; letter-spacing:.14em; text-transform:uppercase; opacity:.9; font-weight:400}
+
+/* ---------- xem ảnh lớn ---------- */
+.box{position:fixed; inset:0; z-index:60; display:grid; place-items:center; padding:max(14px,env(safe-area-inset-top,0px)) max(14px,env(safe-area-inset-right,0px)) max(14px,env(safe-area-inset-bottom,0px)) max(14px,env(safe-area-inset-left,0px))}
+.box-bg{position:absolute; inset:0; background:rgba(22,13,8,.86); border:0; width:100%; cursor:pointer}
+.box-in{position:relative; z-index:2; width:min(1000px,100%); max-height:100%; display:flex; flex-direction:column; gap:12px}
+.box-in img{width:100%; max-height:76vh; object-fit:contain; border-radius:var(--radius); display:block}
+.box-cap{display:flex; align-items:center; justify-content:space-between; gap:14px; flex-wrap:wrap; color:#F7F2E9}
+.box-cap b{font-family:var(--font-display); font-size:19px; font-weight:600; display:block}
+.box-cap span{font-size:14px; letter-spacing:.14em; text-transform:uppercase; opacity:.75}
+.box-nav{display:flex; gap:9px}
+.box-btn{width:44px; height:44px; border-radius:50%; border:1px solid rgba(247,242,233,.45); background:transparent; color:#F7F2E9; cursor:pointer; display:grid; place-items:center; padding:0}
+.box-btn:hover{background:#F7F2E9; color:var(--cocoa); border-color:#F7F2E9}
+.box-btn svg{width:42%; height:42%}
+.box-x{position:absolute; right:0; top:-52px; z-index:3}
+
+/* ---------- lưu ý thật ---------- */
+.notes{display:grid; grid-template-columns:repeat(3,1fr); gap:16px}
+.noteb{background:var(--card); border:1px solid var(--line); border-left:3px solid var(--accent); border-radius:var(--radius); padding:22px 20px; min-width:0}
+.noteb h3{font-size:18.5px; font-weight:600; margin-bottom:8px}
+.noteb p{font-size:16px; color:var(--ink-soft)}
+
+/* ---------- form ---------- */
+.ask{display:grid; grid-template-columns:.9fr 1.1fr; gap:clamp(26px,4vw,54px); align-items:start}
+.ask-shot{border-radius:var(--radius); overflow:hidden; margin:0}
+.ask-shot img{width:100%; aspect-ratio:4/4.2; object-fit:cover; display:block}
+form{display:grid; gap:14px}
+/* minmax(0,1fr) chứ KHÔNG phải 1fr: cỡ nhỏ nhất của 1fr là "vừa đủ chứa nội dung",
+   mà ô ngày trên iPhone có bề ngang bẩm sinh rất rộng ⇒ chỉ một ô đó là bửa cả lưới
+   rộng ra, cả trang kéo qua kéo lại được. */
+.frow2{display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:14px}
+label{display:grid; gap:6px; font-size:14.5px; letter-spacing:.1em; text-transform:uppercase; color:var(--ink-soft); min-width:0}
+input,select,textarea{
+  font-family:var(--font-body); font-size:17px; color:var(--ink);
+  background:var(--card); border:1px solid var(--line); border-radius:10px; padding:11px 13px;
+  width:100%; min-width:0; max-width:100%;
+}
+/* tắt giao diện gốc của hệ cho ô ngày thì nó mới chịu co lại theo width:100% */
+input[type="date"],input[type="time"]{-webkit-appearance:none; appearance:none; text-align:left}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--accent); outline-offset:1px; border-color:var(--accent)}
+textarea{min-height:92px; resize:vertical}
+.form-note{font-size:14.5px; color:var(--ink-soft); font-style:italic}
+.sent{background:var(--accent-soft); border:1px solid var(--accent); border-radius:var(--radius); padding:16px 18px; font-size:16.5px; color:var(--ink)}
+
+/* ---------- chân trang ---------- */
+/* Chân trang là dải đảo màu: phải dùng cặp cocoa/on-cocoa CỐ ĐỊNH, chứ lấy --ink làm
+   nền thì sang chế độ tối token ấy hoá sáng, cả khối chữ kem bên trong mất hút. */
+.foot{background:var(--cocoa); color:var(--on-cocoa)}
+.foot .wrap{padding-block:clamp(36px,5vw,56px); display:grid; grid-template-columns:1.3fr 1fr 1fr; gap:30px}
+.foot h4{font-family:var(--font-display); font-size:17px; letter-spacing:.14em; text-transform:uppercase; font-weight:600; margin-bottom:14px; opacity:.72}
+.foot p,.foot li{font-size:16px; color:rgba(247,242,233,.76); line-height:1.75}
+.foot ul{list-style:none; margin:0; padding:0; display:grid; gap:7px}
+.foot a{text-decoration:none; border-bottom:1px solid rgba(247,242,233,.28)}
+.foot .mark{font-family:var(--font-display); font-style:italic; font-size:25px; margin-bottom:10px}
+.foot-end{border-top:1px solid rgba(247,242,233,.16)}
+.foot-end .wrap{padding-block:18px; display:flex; flex-wrap:wrap; gap:8px 20px; justify-content:space-between; font-size:14.5px; color:rgba(247,242,233,.6); grid-template-columns:none}
+
+@media (max-width:1040px){
+  .items{grid-template-columns:repeat(3,1fr)}
+  .gal{grid-template-columns:repeat(3,1fr)}
+  .steps{grid-template-columns:repeat(3,1fr); gap:22px 14px}
+  .step::after{display:none}
+}
+@media (max-width:900px){
+  .places,.plans,.notes{grid-template-columns:1fr}
+  .h-foot{grid-template-columns:1fr}
+  .ask{grid-template-columns:1fr}
+  .ask-shot{order:-1}
+}
+/* ⚠️⛔ MỐC 1159px, KHÔNG PHẢI 880px NỮA (đổi 04/12) — ⛔ ĐỪNG HẠ VỀ 880, và
+   phải TRÙNG với `index.html`. Thanh đủ món cần ~1077px mà chỗ xếp là
+   `min(bề ngang cửa sổ, 1140) − 32` rồi còn trừ thanh cuộn, nên dưới 1160px
+   cửa sổ là không đủ chỗ. Mốc 880 cũ bỏ sót hẳn dải 881–1159 (iPad ngang 1024,
+   laptop nhỏ 1152). ⛔ Thử mốc 1139 rồi: ở đúng 1140px chỉ dư 8px, mỏng quá.
+   Từ 1160px mới ổn định, dư 23px tới tận 2560px.
+   ⚠️ Con dấu `.seal` vẫn giấu ở mốc 880 như cũ: gom menu xong thì thanh chỉ
+   còn logo + 3 nút, ở 1024px thừa chỗ, giấu đi là mất không. */
+@media (max-width:1159px){
+  .nav .wrap{flex-wrap:nowrap; gap:12px}
+  .burger{display:grid}
+  .nav nav{
+    position:absolute; left:0; right:0; top:100%; display:none; z-index:3;
+    background:var(--cream); border-bottom:1px solid var(--line); box-shadow:0 12px 26px var(--shadow);
+    padding:2px max(16px,env(safe-area-inset-right,0px)) 10px max(16px,env(safe-area-inset-left,0px));
+  }
+  .nav.is-open nav{display:block}
+  .menu{flex-direction:column; flex-wrap:nowrap; gap:0}
+  .menu li{border-bottom:1px solid var(--line)}
+  .menu li:last-child{border-bottom:0}
+  .menu a{display:block; padding:13px 0; font-size:17.5px; border-bottom:0}
+
+  /* ---- LỚP MỜ + KHOÁ CUỘN KHI MỞ MENU (thêm 27/11) ----
+     Giống hệt trang chủ, ghi chú đầy đủ nằm ở `index.html`.
+     Sửa bên này thì sửa luôn bên kia. */
+  .nav-man{
+    display:block; position:fixed; left:0; right:0; bottom:0;
+    top:calc(env(safe-area-inset-top,0px) + var(--navh,64px));
+    z-index:2; border:0; padding:0; margin:0; cursor:pointer;
+    background:rgba(46,32,23,.42);
+    touch-action:none; overscroll-behavior:contain;
+    visibility:hidden; opacity:0;
+    transition:opacity var(--ms-vua) var(--nhip-muot), visibility 0s linear var(--ms-vua);
+  }
+  .nav.is-open .nav-man{visibility:visible; opacity:1; transition-delay:0s, 0s}
+  /* ⚠️⚠️ CHỈ khoá ở `html`. Thêm `body` vào là `position:sticky` của thanh logo
+     chết, thanh trôi mất khỏi màn cùng cả khay menu. Xem ghi chú dài ở trang chủ. */
+  html.menu-mo{overflow:hidden}
+  html.menu-mo body{padding-right:var(--thanhcuon,0px)}
+
+}
+
+/* ⚠️⛔ KHỐI NÀY PHẢI Ở MỐC 880, ĐỪNG GỘP NGƯỢC LÊN KHỐI 1159 Ở TRÊN.
+   Đây là luật ĐIỆN THOẠI (ô chạm 44px, chữ nhỏ lại, thanh logo mỏng bớt), còn
+   khối trên là luật GOM MENU VÀO BA GẠCH — hai chuyện khác nhau. Ngày 04/12
+   em đổi mốc khối trên 880→1159 mà quên tách, thành ra laptop 1152px bị ăn cả
+   ô chạm 44px lẫn chữ 13.5px của điện thoại; `index.html` để riêng từ đầu nên
+   không dính. Đo ra: thanh trang cưới cao 78px còn trang chủ 88px ở cùng khổ
+   881–1159 — lệch 10px giữa hai trang, bấm qua lại là thấy nhảy. */
+@media (max-width:880px){
+  .strip a, .foot a, .more{display:inline-flex; align-items:center; min-height:44px}
+  .foot .foot-lk{gap:0}
+  .strip .wrap{font-size:15px}
+  .kicker{font-size:13.5px}
+  .nav .wrap{padding-block:11px}
+  .nav.is-stuck .wrap{padding-block:8px}
+}
+
+/* Thanh thông báo gọn còn một dòng ở màn hẹp — xem ghi chú ở trang chủ. */
+@media (max-width:620px){
+  /* ⚠️ Phải đủ `.strip .wrap > span...`: `.strip span{display:flex}` ở trên mạnh
+     hơn `.strip-tin` nên viết tắt là KHÔNG ăn. Xem ghi chú dài ở trang chủ. */
+  .strip .wrap > span.strip-tin{display:none}
+  .strip-dc b{display:none}
+  .strip .wrap{padding-block:0; flex-wrap:nowrap; gap:12px; white-space:nowrap; justify-content:space-between}
+  .strip .wrap > span.strip-dc{flex:1 1 auto; min-width:0; align-items:center; min-height:44px; overflow:hidden; text-overflow:ellipsis}
+  .strip .wrap > span:last-child{flex:none; align-items:center; min-height:44px}
+}
+@media (max-width:620px){
+  .items{grid-template-columns:1fr}
+  .gal{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:1fr}
+  .frow2{grid-template-columns:minmax(0,1fr)}
+  .foot .wrap{grid-template-columns:1fr}
+  .box-x{top:0; right:0}
+}
+@media (max-width:480px){
+  /* chữ phụ dưới tên tiệm rơi hai dòng làm thanh menu cao lên */
+  .logo-sub{display:none}
+}
+/* luật cũ gộp vào khối "giảm chuyển động" đầy đủ ở cuối tệp */
+
+/* ---------- nút đổi sáng / tối ---------- */
+/* Cùng khuôn với nút giỏ. Đang sáng thì bày mặt trăng (bấm để sang tối),
+   đang tối thì bày mặt trời. Ba trạng thái của chủ đề đều phải lo:
+   chưa chọn gì (theo máy), tự chọn sáng, tự chọn tối. */
+.chude{
+  width:42px; height:42px; flex:none; border-radius:50%;
+  border:1px solid var(--line); background:transparent; color:var(--ink);
+  cursor:pointer; display:grid; place-items:center; padding:0;
+  transition:color var(--ms-nhanh) var(--nhip-muot), border-color var(--ms-nhanh) var(--nhip-muot);
+}
+.chude svg{width:20px; height:20px; grid-area:1/1}
+.chude:hover{border-color:var(--accent); color:var(--accent)}
+.chude .chude-troi{display:none}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]) .chude .chude-trang{display:none}
+  :root:not([data-theme="light"]) .chude .chude-troi{display:block}
+}
+:root[data-theme="dark"] .chude .chude-trang{display:none}
+:root[data-theme="dark"] .chude .chude-troi{display:block}
+
+/* ---------- chạm vào ô gõ mà iPhone đừng tự phóng to ---------- */
+/* Safari trên iPhone có một luật cứng: bấm vào ô nhập mà chữ trong ô NHỎ HƠN 16px thì
+   nó TỰ PHÓNG TO cả trang để chữ to lên. Phóng xong thì trang rộng hơn màn hình nên
+   kéo qua kéo lại được, bàn phím lại che mất ô đang gõ — và mức phóng đó GIỮ NGUYÊN
+   khi sang trang khác, nên trang mới vào cũng kéo ngang theo.
+   Không chữa bằng cách khoá phóng to (user-scalable=no) vì như vậy người mắt kém hết
+   phóng chữ để đọc. Cứ cho ô gõ đúng 16px là Safari không phóng nữa. Chỉ áp cho máy
+   dùng ngón tay, màn hình chuột vẫn giữ cỡ chữ cũ cho cân. */
+@media (pointer:coarse){
+  input,select,textarea{font-size:18px}
+}
+
+/* ================= CHUYỂN ĐỘNG ================= */
+/* Cùng bộ luật với trang chủ, xem chú thích đầy đủ ở index.html. */
+
+/* Cả khối nấp sau `html.co-hieu-ung` do JS gắn ⇒ không có JS thì KHÔNG luật nào ẩn
+   nội dung, trang hiện đủ như thường. `transition` cố ý đặt ở trạng thái HIỆN, để cú
+   ẩn ban đầu xảy ra tức thì chứ không mờ dần xuống làm trang nháy một cái. */
+html.co-hieu-ung [data-vao]{opacity:0; transform:translateY(20px)}
+html.co-hieu-ung [data-vao].hien{
+  opacity:1; transform:none;
+  transition:opacity var(--ms-cham) var(--nhip-ra), transform var(--ms-cham) var(--nhip-ra);
+}
+
+/* ảnh trong thẻ địa điểm thở một nhịp, giống thẻ bánh bên trang chủ */
+.place figure img{transition:transform var(--ms-cham) var(--nhip-ra)}
+.place:hover figure img{transform:scale(1.06)}
+
+/* bấm vào phải thấy lún — trên điện thoại không có rê chuột */
+.btn{
+  transition:background var(--ms-nhanh) var(--nhip-muot), color var(--ms-nhanh) var(--nhip-muot),
+             border-color var(--ms-nhanh) var(--nhip-muot), transform var(--ms-nhanh) var(--nhip-nay);
+}
+.btn:active,.chude:active,.burger:active,.more:active,.shot:active{transform:scale(.96)}
+
+/* gạch chân chạy từ trái sang chứ không bật cái một */
+.more{
+  border-bottom-color:transparent;
+  background-image:linear-gradient(currentColor,currentColor);
+  background-repeat:no-repeat; background-position:0 100%; background-size:100% 1px;
+  transition:background-size var(--ms-vua) var(--nhip-ra), color var(--ms-nhanh) var(--nhip-muot), transform var(--ms-nhanh) var(--nhip-nay);
+}
+.more:hover{background-size:0 1px; color:var(--ink)}
+
+/* máy nào xin bớt chuyển động thì tắt hết VÀ ép nội dung hiện đủ */
+/* ---------- ẢNH LỚN ĐẦU TRANG: CHO NÓ SỐNG ---------- */
+/* Giống hệt trang bánh, để hai trang nhìn như cùng một nhà làm ra. */
+@keyframes anhTroi{from{transform:scale(1.04)} to{transform:scale(1.13) translate3d(-1.3%,-1.1%,0)}}
+html.co-hieu-ung .chero-bg{animation:anhTroi 11s var(--nhip-muot) both}
+
+/* chữ to ngoi lên từ sau một tấm màn; mép để âm cho bóng chữ khỏi bị xén */
+@keyframes moMan{
+  from{opacity:0; clip-path:inset(0 -14% 108% -14%); transform:translateY(.14em)}
+  to{opacity:1; clip-path:inset(0 -14% -26% -14%); transform:none}
+}
+@keyframes ngoiLenCuoi{from{opacity:0; transform:translateY(22px)} to{opacity:1; transform:none}}
+html.co-hieu-ung .chero .h-eyebrow{animation:ngoiLenCuoi .8s var(--nhip-ra) .06s backwards}
+html.co-hieu-ung .chero .h-small{animation:ngoiLenCuoi .8s var(--nhip-ra) .14s backwards}
+html.co-hieu-ung .chero .h-word{animation:moMan 1.05s var(--nhip-ra) .22s backwards}
+html.co-hieu-ung .chero .h-script{animation:ngoiLenCuoi .72s var(--nhip-ra) .62s backwards}
+
+/* nút kem đặc: màu nâu dâng lên từ đáy nút. Chữ đợi dâng xong mới đổi, đổi sớm thì
+   có nửa nhịp chữ trắng nằm trên nền kem, đọc không ra. */
+.btn--cream-solid{position:relative; overflow:hidden; z-index:0}
+.btn--cream-solid::before{
+  content:""; position:absolute; inset:0; z-index:-1; background:var(--accent);
+  transform:translateY(100%); transition:transform var(--ms-vua) var(--nhip-ra);
+}
+.btn--cream-solid:hover,.btn--cream-solid:focus-visible{
+  background:var(--on-cocoa); color:var(--on-mac);
+  transition:color 0s var(--ms-vua), transform var(--ms-nhanh) var(--nhip-nay);
+}
+.btn--cream-solid:hover::before,.btn--cream-solid:focus-visible::before{transform:none}
+
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important; transition:none!important}
+  html{scroll-behavior:auto}
+  html.co-hieu-ung [data-vao]{opacity:1!important; transform:none!important}
+}
+
+/* ---- NÚT VỀ ĐẦU TRANG (thêm 27/11) ----
+   Trang này cuộn 9.553px trên điện thoại, khoảng 13 màn liền một mạch. Thanh logo
+   dính trên cùng nên vẫn bấm được để sang trang chủ, nhưng không có cách nào quay
+   lại ĐẦU TRANG NÀY ngoài vuốt ngược cả chục lần.
+   `z-index:45` để nằm dưới thanh logo (50) nhưng trên mọi nội dung.
+   Đệm theo `env(safe-area-inset-*)` để không chui xuống dưới thanh vuốt của iPhone. */
+.lendau{
+  position:fixed; z-index:45;
+  right:calc(16px + env(safe-area-inset-right,0px));
+  bottom:calc(16px + env(safe-area-inset-bottom,0px));
+  width:46px; height:46px; border-radius:50%; padding:0;
+  border:1px solid var(--line); background:var(--cream); color:var(--accent);
+  display:grid; place-items:center; cursor:pointer;
+  box-shadow:0 8px 22px var(--shadow);
+  opacity:0; visibility:hidden; transform:translateY(8px);
+  transition:opacity var(--ms-vua) var(--nhip-muot), transform var(--ms-vua) var(--nhip-ra), visibility 0s linear var(--ms-vua);
+}
+.lendau.hien{opacity:1; visibility:visible; transform:none; transition-delay:0s,0s,0s}
+.lendau svg{width:20px; height:20px}
+.lendau:hover{border-color:var(--accent)}
+.lendau:active{transform:scale(.94)}
+</style>
+<script>
+/* Đặt lại chủ đề đã lưu NGAY từ đầu, trước khi trang vẽ ra. Để xuống cuối trang thì
+   trang loé sáng một nhịp rồi mới tối, nhìn rất chướng. */
+try{var t=localStorage.getItem('bacongau:chude'); if(t==='dark'||t==='light') document.documentElement.setAttribute('data-theme',t);}catch(e){}
+</script>
+
+<!-- ═══════════ DỮ LIỆU CÓ CẤU TRÚC CHO GOOGLE (thêm 02/12) ═══════════
+     Khối này khách KHÔNG nhìn thấy. Nó nói bằng ngôn ngữ máy cho Google
+     biết đây là một TIỆM BÁNH, ở đâu, gọi số nào, mở mấy giờ — thay vì
+     bắt Google tự đoán mò từ chữ trên trang.
+
+     Đổi lại: Google có thể hiện thẳng "Đang mở cửa · đóng lúc 22:30"
+     trong kết quả tìm kiếm, và nó khớp dữ liệu này với Google Business
+     Profile của tiệm nên hai bên củng cố lẫn nhau.
+
+     ⚠️ SỬA KHI LÊN TÊN MIỀN THẬT: hai chỗ `https://hoagtan-bacongau.pages.dev/` bên dưới
+        (`@id` và `url`) cùng đường dẫn ảnh. Tìm nhanh bằng chữ `tenmien`.
+        `@id` phải GIỐNG HỆT trên cả hai trang thì Google mới hiểu là
+        CÙNG MỘT tiệm chứ không phải hai cửa hàng khác nhau.
+
+     ⚠️ SỬA KHI ĐỔI GIÁ/GIỜ: `priceRange` NỚI RA 03/12/2026 ⇒ 15.000đ – 1,2 tỷ.
+        Đầu dưới 15.000đ là món bánh rẻ nhất bên trang chủ (tart trứng). Đầu
+        trên là gói tiệc cưới `Sân vườn` NGAY TRONG TRANG NÀY.
+        ⚠️ Hai trang DÙNG CHUNG `@id` ⇒ con số này phải GIỐNG HỆT ở CẢ HAI file.
+        Sửa một bên mà quên bên kia là Google đọc ra hai tiệm khác nhau.
+
+     Kiểm sau khi lên mạng: search.google.com/test/rich-results
+     ═══════════════════════════════════════════════════════════════ -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Bakery",
+  "@id": "https://hoagtan-bacongau.pages.dev/#tiem",
+  "name": "Tiệm Bánh Ba Con Gấu",
+  "description": "Tiệm bánh ở Thủ Dầu Một. Bánh kem đặt riêng, bánh ngọt, bánh mì và bánh bao làm tại lò mỗi ngày. Nhận trang trí tiệc cưới trọn gói.",
+  "url": "https://hoagtan-bacongau.pages.dev/",
+  "image": "https://hoagtan-bacongau.pages.dev/bacongau-img/hero-banh.jpg",
+  "telephone": "+84039*******",
+  "priceRange": "15.000đ - 1.200.000.000đ",
+  "currenciesAccepted": "VND",
+  "paymentAccepted": "Tiền mặt, Chuyển khoản",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "(ẩn trong bản thử)",
+    "addressLocality": "Thủ Dầu Một",
+    "addressRegion": "TP.HCM",
+    "addressCountry": "VN"
+  },
+  "openingHoursSpecification": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+        "Monday", "Tuesday", "Wednesday", "Thursday",
+        "Friday", "Saturday", "Sunday"
+      ],
+      "opens": "06:00",
+      "closes": "22:30"
+    }
+  ],
+  "hasMap": "https://www.google.com/maps/search/tiem+banh+thu+dau+mot",
+
+  "areaServed": {
+    "@type": "City",
+    "name": "Thủ Dầu Một"
+  }
+}
+</script>
+</head>
+<body>
+
+
+<div class="band strip">
+  <div class="wrap">
+    <span class="strip-tin">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 20s-7-4.4-7-9.2A4 4 0 0 1 12 8a4 4 0 0 1 7 2.8C19 15.6 12 20 12 20z" stroke-linejoin="round"/></svg>
+      Nhận trang trí ở Thủ Dầu Một và lân cận.
+    </span>
+    <span class="strip-dc">(địa chỉ ẩn)<b></b> · <b>Mỗi ngày </b>06:00 – 22:30</span>
+    <span><a href="https://www.google.com/maps/search/tiem+banh+thu+dau+mot">Chỉ đường</a></span>
+  </div>
+</div>
+
+<header class="band nav" id="nav">
+  <div class="wrap">
+    <a class="logo" href="index.html">
+      <svg viewBox="0 0 120 120" aria-hidden="true">
+        <circle cx="28" cy="30" r="15" fill="none" stroke="currentColor" stroke-width="5"/>
+        <circle cx="92" cy="30" r="15" fill="none" stroke="currentColor" stroke-width="5"/>
+        <circle cx="60" cy="63" r="39" fill="none" stroke="currentColor" stroke-width="5"/>
+        <ellipse cx="60" cy="79" rx="19" ry="14" fill="none" stroke="currentColor" stroke-width="4"/>
+        <circle cx="47" cy="57" r="3.6" fill="currentColor"/><circle cx="73" cy="57" r="3.6" fill="currentColor"/>
+        <ellipse cx="60" cy="71" rx="5.6" ry="4" fill="currentColor"/>
+      </svg>
+      <span>
+        <span class="logo-name">Ba Con Gấu</span>
+        <span class="logo-sub">Patisserie · Thủ Dầu Một</span>
+      </span>
+    </a>
+    <nav id="menu-nav">
+      <ul class="menu">
+        <li><a href="index.html">Trang chủ</a></li>
+        <li><a href="index.html#ban-chay">Bảng bánh</a></li>
+        <li><a href="bacongau-cuoi.html" aria-current="page">Tiệc cưới</a></li>
+        <li><a href="index.html#cau-chuyen">Câu chuyện</a></li>
+        <li><a href="index.html#ghe-tiem">Ghé tiệm</a></li>
+        <li><a href="index.html?don=1">Đơn đã đặt</a></li>
+        <li><a href="#lien-he">Liên hệ</a></li>
+      </ul>
+    </nav>
+    <button class="chude" type="button" id="chude" aria-label="Chuyển sang chế độ tối">
+      <svg class="chude-trang" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
+        <path d="M20.5 14.6A8.6 8.6 0 0 1 9.4 3.5a8.6 8.6 0 1 0 11.1 11.1Z" stroke-linejoin="round"/>
+      </svg>
+      <svg class="chude-troi" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
+        <circle cx="12" cy="12" r="4.1"/>
+        <path d="M12 2.7v2.1M12 19.2v2.1M2.7 12h2.1M19.2 12h2.1M5.5 5.5 7 7M17 17l1.5 1.5M18.5 5.5 17 7M7 17l-1.5 1.5" stroke-linecap="round"/>
+      </svg>
+    </button>
+    <a class="bag" id="bag" href="index.html?gio=1" aria-label="Giỏ hàng · về trang chủ để đặt">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+        <path d="M2.4 3.2h2.2L5.9 6.6" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M5.9 6.6h14.5l-1.9 8.1H9.2Z" stroke-linecap="round" stroke-linejoin="round"/>
+        <circle cx="10.3" cy="19" r="1.4"/>
+        <circle cx="17.6" cy="19" r="1.4"/>
+      </svg>
+      <span class="bag-n" id="bag-n" hidden>0</span>
+    </a>
+    <button class="burger" type="button" id="burger" aria-label="Mở menu" aria-expanded="false" aria-controls="menu-nav">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" stroke-linecap="round"/></svg>
+    </button>
+    <span class="seal" aria-hidden="true">
+      <svg viewBox="0 0 120 120">
+        <circle cx="28" cy="30" r="15" fill="currentColor"/><circle cx="92" cy="30" r="15" fill="currentColor"/>
+        <circle cx="60" cy="63" r="39" fill="currentColor"/>
+        <ellipse cx="60" cy="79" rx="19" ry="14" fill="#8F5430"/>
+        <circle cx="47" cy="57" r="4" fill="#8F5430"/><circle cx="73" cy="57" r="4" fill="#8F5430"/>
+      </svg>
+    </span>
+  </div>
+  <!-- Lớp mờ sau menu — phải là nút thật, xem ghi chú ở trang chủ. -->
+  <button class="nav-man" type="button" id="nav-man" tabindex="-1" aria-label="Đóng menu"></button>
+</header>
+
+<main id="top">
+
+<section class="chero">
+  <img class="chero-bg" src="bacongau-img/cuoi-loidi.jpg" alt="Lối đi vào lễ cưới trang trí hoa">
+  <div class="wrap">
+    <p class="h-eyebrow">Dịch vụ trang trí · Thủ Dầu Một và lân cận</p>
+    <p class="h-small">Trang trí</p>
+    <h1 class="h-word">CƯỚI<span class="h-script">trọn gói.</span></h1>
+    <div class="h-foot">
+      <p>Nhà Gấu làm bánh cưới từ lâu rồi, nên nhận luôn cả bàn tiệc: cổng hoa, lối đi, backdrop sân khấu, bàn gallery, hoa để bàn.</p>
+      <div class="h-btns">
+        <a class="btn btn--cream-solid" href="#bao-gia">Xem gói &amp; giá →</a>
+        <a class="btn btn--cream" href="#khao-sat">Đặt lịch khảo sát →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band section" id="noi-to-chuc">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <span class="kicker">Tổ chức ở đâu</span>
+        <h2>Ba kiểu tiệc, <i>ba cách làm</i> khác nhau</h2>
+        <p class="lead">Chỗ tổ chức quyết định gần như mọi thứ: làm được gì, mất bao lâu, tốn bao nhiêu. Nói trước cho anh chị đỡ bất ngờ.</p>
+      </div>
+    </div>
+
+    <div class="places">
+      <article class="place">
+        <figure><img src="bacongau-img/cuoi-sanh.jpg" alt="Sảnh tiệc cưới trong nhà hàng" loading="lazy"></figure>
+        <div class="place-body">
+          <h3>Nhà hàng tiệc cưới</h3>
+          <p>Sảnh có sẵn, nhà hàng đã lo phần khung. Nhà Gấu làm phần nhìn.</p>
+          <ul>
+            <li>Cổng hoa lối vào sảnh</li>
+            <li>Backdrop sân khấu, bàn gallery</li>
+            <li>Hoa để bàn, bánh cưới, tháp ly</li>
+          </ul>
+          <p class="warn">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 8v6M12 17.5v.5" stroke-linecap="round"/><circle cx="12" cy="12" r="9"/></svg>
+            Nhiều nhà hàng tính phí khi mang đồ trang trí bên ngoài vào. Hỏi kỹ trước khi chốt sảnh.
+          </p>
+        </div>
+      </article>
+
+      <article class="place">
+        <figure><img src="bacongau-img/cuoi-cong.jpg" alt="Cổng cưới kết hoa tại nhà" loading="lazy"></figure>
+        <div class="place-body">
+          <h3>Tại nhà, dựng rạp</h3>
+          <p>Thoải mái nhất. Muốn làm gì cũng được, miễn sân đủ rộng.</p>
+          <ul>
+            <li>Cổng cưới kết hoa hoặc lá dừa</li>
+            <li>Bàn gia tiên, phông chữ hỷ</li>
+            <li>Rạp, bàn ghế, cổng chào lối vào</li>
+          </ul>
+          <p class="warn">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 8v6M12 17.5v.5" stroke-linecap="round"/><circle cx="12" cy="12" r="9"/></svg>
+            Cổng rồng phượng cỡ lớn chỉ làm được ở đây — sảnh nhà hàng không đủ trần và cửa.
+          </p>
+        </div>
+      </article>
+
+      <article class="place">
+        <figure><img src="bacongau-img/cuoi-vuon.jpg" alt="Tiệc cưới sân vườn buổi tối có đèn dây" loading="lazy"></figure>
+        <div class="place-body">
+          <h3>Ngoài trời, sân vườn</h3>
+          <p>Đẹp nhất lúc chiều muộn. Cũng là kiểu dễ hỏng nhất.</p>
+          <ul>
+            <li>Lối đi, cổng hoa, ghế hai bên</li>
+            <li>Bàn dài, đèn dây, tiểu cảnh chụp hình</li>
+            <li>Khu cocktail đón khách</li>
+          </ul>
+          <p class="warn">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 8v6M12 17.5v.5" stroke-linecap="round"/><circle cx="12" cy="12" r="9"/></svg>
+            Luôn phải có phương án mưa: nhà bạt, quạt, máy phát. Khoản này hay bị quên khi tính tiền.
+          </p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="band band--alt section" id="hang-muc">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <span class="kicker">Nhà Gấu làm những gì</span>
+        <h2>Hạng mục <i>trang trí</i></h2>
+      </div>
+      <span class="hand">từ cái bánh tới bàn tiệc ♡</span>
+    </div>
+
+    <div class="items">
+      <div class="cell">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 20V9a8 8 0 0 1 16 0v11" stroke-linecap="round"/><path d="M4 20h16" stroke-linecap="round"/></svg>
+        <span><b>Cổng hoa</b><span>Cổng vào tiệc, kết hoa tươi hoặc lá dừa theo kiểu miền Tây.</span></span>
+      </div>
+      <div class="cell">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M8 20L10 5M16 20l-2-15" stroke-linecap="round"/><path d="M5 20h14" stroke-linecap="round"/></svg>
+        <span><b>Lối đi</b><span>Thảm, trụ hoa hai bên, cánh hoa rải lối.</span></span>
+      </div>
+      <div class="cell">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3" y="5" width="18" height="12" rx="2"/><path d="M8 21h8" stroke-linecap="round"/></svg>
+        <span><b>Backdrop sân khấu</b><span>Phông sau sân khấu, tên cô dâu chú rể, đèn.</span></span>
+      </div>
+      <div class="cell">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 9h16v10H4z" stroke-linejoin="round"/><path d="M4 9l3-4h10l3 4" stroke-linejoin="round"/></svg>
+        <span><b>Bàn gallery đón khách</b><span>Bàn ký tên, khung ảnh, hộp phong bì.</span></span>
+      </div>
+      <div class="cell">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><ellipse cx="12" cy="10" rx="8" ry="4"/><path d="M12 14v6M8 20h8" stroke-linecap="round"/></svg>
+        <span><b>Hoa để bàn tiệc</b><span>Bình hoa từng bàn, khăn, số bàn.</span></span>
+      </div>
+      <div class="cell">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M5 20h14V9H5z" stroke-linejoin="round"/><path d="M8 9V6a4 4 0 0 1 8 0v3" stroke-linecap="round"/></svg>
+        <span><b>Bàn gia tiên</b><span>Phông chữ hỷ, lư, mâm quả, hoa hai bên.</span></span>
+      </div>
+      <div class="cell">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M6 20h12V11H6z" stroke-linejoin="round"/><path d="M8 11V8h8v3M12 4v4" stroke-linecap="round"/></svg>
+        <span><b>Bánh cưới &amp; tháp ly</b><span>Nhà Gấu tự làm bánh — không phải đặt bên ngoài.</span></span>
+      </div>
+      <div class="cell">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="9" r="5"/><path d="M12 14v7M9 21h6" stroke-linecap="round"/></svg>
+        <span><b>Hoa cầm tay</b><span>Hoa cô dâu, hoa cài áo chú rể và nhà trai.</span></span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band section" id="bao-gia">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <span class="kicker">Gói &amp; giá</span>
+        <h2>Ba gói <i>sẵn</i>, sửa được theo ý</h2>
+        <!-- ⚠️ ĐỪNG ĐƯA LẠI MỐC "30 BÀN" HAY "HOA TƯƠI THEO MÙA" VÀO CÂU NÀY.
+             Câu cũ ghi "giá tính cho tiệc khoảng 30 bàn ở Thủ Dầu Một, hoa tươi
+             theo mùa" — cả ba vế đều là vế RẺ NHẤT, trong khi giá là 200tr–1,2 tỷ:
+             cả một đám cưới 30 bàn ở Bình Dương (tiền bàn + sảnh) chỉ 150–250tr,
+             nên riêng trang trí 1,2 tỷ cho 30 bàn = 40 triệu/bàn, tự mâu thuẫn.
+             Câu cũ còn ghi "đổi sang hoa nhập thì CỘNG THÊM" trong khi thẻ gói
+             Trọn gói lại ghi "có hoa nhập" — bỏ hẳn vế đó, để từng gói tự nói
+             dùng hoa gì. -->
+        <p class="lead">Ba gói chênh nhau ở độ cầu kỳ của concept chứ không chỉ ở số hạng mục. Cả ba đều làm được ở nhà hàng, tại nhà hay ngoài trời — chỗ tổ chức không quyết định gói. Giá tính cho tiệc từ 50 bàn trở lên ở Thủ Dầu Một và lân cận, thi công nhiều ngày. Thêm bàn, đi xa hơn hoặc đổi concept giữa chừng thì nhà Gấu báo lại — từng khoản ghi rõ trước khi làm.</p>
+      </div>
+    </div>
+
+    <!-- ══ GIÁ BA GÓI — SỬA 03/12/2026 ══
+         Trước là 8 / 18 / 35 triệu. Tấn chốt đưa lên mức thật của thị trường:
+         *"trên thực tế có giá vài trăm triệu đến hơn 1 tỷ"*.
+         Số lấy theo bảng giá trang trí tiệc cưới công bố của các bên làm nghề
+         (tra 03/12/2026): Basic 15–30tr · Standard 40–80tr · Premium 100–200tr
+         (concept riêng, hoa tươi, ánh sáng, 3D) · Luxury 250–500tr trở lên;
+         tiệc sân vườn Sài Gòn: cơ bản 20–50tr · rustic/elegant 80–150tr ·
+         concept riêng 150–300tr.
+         ⚠️ CHƯA CÓ TIỆM DUYỆT. Đây là giá THỊ TRƯỜNG, không phải báo giá của
+         tiệm. Tiệm đưa bảng giá thật thì thay vào đây.
+         ⚠️ Riêng thị trường BÌNH DƯƠNG đo ra thấp hơn hẳn: gói cơ bản 3,5–6tr,
+         tiêu chuẩn 6,5–12tr, trọn gói tới ~20tr. Mức ở đây là mức Hà Nội / Sài
+         Gòn hạng cao — đã nói rõ với Tấn, Tấn vẫn chọn mức này.
+         ✅ NỘI DUNG TỪNG GÓI VIẾT LẠI CÙNG NGÀY cho xứng mức giá. Bản cũ tả
+         `backdrop sân khấu cơ bản`, `hoa để bàn cho 30 bàn` — đó là mô tả của
+         hạng Basic 15–30tr, dán cạnh con số 1,2 tỷ thì đọc vào thấy lệch ngay.
+         Nội dung mới bám đúng thứ mà hạng Premium/Luxury thật sự bán: concept
+         riêng + phối cảnh 3D, hoa tươi (có hàng nhập), ánh sáng nghệ thuật,
+         tiểu cảnh dựng riêng.
+         ⚠️ Gói `Sân vườn` giờ GỒM nhà bạt / sàn lót / máy phát điện. Mục
+         "Tiệc ngoài trời luôn tốn thêm" ở cuối trang đã sửa theo cho khỏi đá
+         nhau — ⛔ sửa một chỗ nhớ xem chỗ kia. -->
+    <div class="plans">
+      <article class="plan">
+        <!-- ⚠️ GÓI RẺ NHẤT PHẢI CÓ ĐỦ 5 HẠNG MỤC LÕI: backdrop/sân khấu · LỐI ĐI ·
+             cổng hoa · bàn gallery · HOA ĐỂ BÀN. Bản cũ thiếu lối đi và gạch bỏ
+             hoa để bàn, trong khi mọi bảng giá nghề đều xếp hai món đó vào gói
+             BASIC 35–45tr ⇒ gói 200tr phủ ít hạng mục hơn gói 40tr, và còn đá
+             luôn câu mở đầu trang ("nhận luôn cả bàn tiệc: cổng hoa, lối đi,
+             backdrop sân khấu, bàn gallery, hoa để bàn"). ⛔ ĐỪNG BỎ RA LẠI. -->
+        <h3>Gói Concept</h3>
+        <div><span class="from">Từ</span><div class="cost">200.000.000đ</div></div>
+        <ul>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M5 12.5l5 5L19 7" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Concept riêng, dựng phối cảnh 3D trước khi chốt</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M5 12.5l5 5L19 7" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Cổng hoa, backdrop sân khấu kết hoa tươi theo mùa</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M5 12.5l5 5L19 7" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Lối đi trải thảm, trụ hoa hai bên</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M5 12.5l5 5L19 7" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Bàn gallery, bàn ký tên, khu đón khách</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M5 12.5l5 5L19 7" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Hoa để bàn cả tiệc, ánh sáng nghệ thuật sân khấu</span></li>
+          <li class="off"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M7 7l10 10M17 7L7 17" stroke-linecap="round"/></svg><span>Bàn gia tiên, bánh cưới nhiều tầng, hoa cầm tay</span></li>
+        </ul>
+        <a class="btn btn--line" href="#khao-sat">Chọn gói này</a>
+      </article>
+
+      <article class="plan plan--pick">
+        <h3>Gói Trọn gói</h3>
+        <div><span class="from">Từ</span><div class="cost">500.000.000đ</div></div>
+        <ul>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M5 12.5l5 5L19 7" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Toàn bộ gói Concept, đổi sang hoa nhập</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M5 12.5l5 5L19 7" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Hoa treo trần, trụ hoa cao dọc lối đi</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M5 12.5l5 5L19 7" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Bàn gia tiên: phông chữ hỷ, lư, mâm quả, hoa</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M5 12.5l5 5L19 7" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Bánh cưới nhiều tầng, tháp ly, bàn tráng miệng</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M5 12.5l5 5L19 7" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Hoa cầm tay, hoa cài áo, hoa trang trí xe</span></li>
+          <li class="off"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M7 7l10 10M17 7L7 17" stroke-linecap="round"/></svg><span>Cổng rồng phượng, sân khấu ngoài trời dựng riêng</span></li>
+        </ul>
+        <a class="btn btn--solid" href="#khao-sat">Chọn gói này</a>
+      </article>
+
+      <article class="plan">
+        <!-- ⚠️ ĐỪNG ĐẶT LẠI TÊN "GÓI SÂN VƯỜN". Trang có hẳn một mục chia BA KIỂU
+             NƠI TỔ CHỨC (nhà hàng · tại nhà · ngoài trời) như ba LỰA CHỌN, nên lấy
+             "Sân vườn" làm BẬC GIÁ ĐẮT NHẤT là bắt khách làm tiệc sân vườn bình
+             thường phải mua gói 1,2 tỷ. Ba gói giờ là ba BẬC, làm được ở cả ba nơi. -->
+        <h3>Gói Đại tiệc</h3>
+        <div><span class="from">Từ</span><div class="cost">1.200.000.000đ</div></div>
+        <ul>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M5 12.5l5 5L19 7" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Toàn bộ gói Trọn gói</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M5 12.5l5 5L19 7" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Sân khấu ngoài trời dựng riêng, đèn nghệ thuật</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M5 12.5l5 5L19 7" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Cổng rồng phượng kết lá dừa hoặc vỏ sò, cao trên 4m</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M5 12.5l5 5L19 7" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Bàn dài, quầy bar, khu cocktail đón khách</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M5 12.5l5 5L19 7" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Nhiều tiểu cảnh chụp hình dựng theo concept</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M5 12.5l5 5L19 7" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Nhà bạt, sàn lót, máy phát điện dự phòng</span></li>
+        </ul>
+        <a class="btn btn--line" href="#khao-sat">Chọn gói này</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="band band--alt section">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <span class="kicker">Làm thế nào</span>
+        <h2>Từ lúc nhắn tới lúc <i>dọn xong</i></h2>
+      </div>
+    </div>
+    <div class="steps">
+      <div class="step"><b>Nhắn tư vấn</b><span>Gửi ngày cưới, chỗ tổ chức, số bàn. Nhà Gấu báo còn nhận được không.</span></div>
+      <div class="step"><b>Khảo sát mặt bằng</b><span>Ra tận nơi đo sảnh hoặc sân, chụp lại, bàn kiểu trang trí.</span></div>
+      <div class="step"><b>Chốt mẫu &amp; báo giá</b><span>Gửi phối cảnh và bảng giá chi tiết. Cọc 30% là giữ ngày.</span></div>
+      <div class="step"><b>Thi công</b><span>Dựng trước một ngày với tiệc lớn, sáng sớm với tiệc nhỏ.</span></div>
+      <div class="step"><b>Dọn sau tiệc</b><span>Tháo dỡ trong đêm hoặc sáng hôm sau, trả lại mặt bằng sạch.</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="band section" id="thu-vien">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <span class="kicker">Bấm vào ảnh để xem lớn</span>
+        <h2>Thư viện <i>công trình</i></h2>
+      </div>
+      <span class="more" style="border:0; cursor:default; color:var(--ink-soft)">Ảnh minh hoạ, chưa phải công trình thật</span>
+    </div>
+
+    <div class="filters" id="filters" role="group" aria-label="Lọc theo nơi tổ chức">
+      <span class="flabel">Nơi tổ chức</span>
+    </div>
+
+    <div class="gal" id="gal"></div>
+  </div>
+</section>
+
+<section class="band band--alt section">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <span class="kicker">Nói trước cho rõ</span>
+        <h2>Ba điều khách <i>hay vỡ lẽ</i> muộn</h2>
+      </div>
+    </div>
+    <div class="notes">
+      <article class="noteb">
+        <h3>Phí mang đồ ngoài vào</h3>
+        <p>Nhiều trung tâm tiệc cưới có bộ phận trang trí riêng, nên tính thêm phí nếu khách thuê bên ngoài. Hỏi khoản này ngay lúc xem sảnh, đừng để chốt xong mới biết.</p>
+      </article>
+      <article class="noteb">
+        <h3>Cổng rồng phượng không vào sảnh được</h3>
+        <p>Loại cổng kết lá dừa hay vỏ sò kiểu miền Tây thường cao 4m trở lên và nặng hàng trăm ký. Chỉ dựng được ngoài trời hoặc tại nhà, không nhà hàng nào nhận.</p>
+      </article>
+      <article class="noteb">
+        <h3>Tiệc ngoài trời luôn tốn thêm</h3>
+        <p>Nhà bạt, quạt hơi nước, máy phát điện, sàn lót — mấy khoản này không nằm trong tiền trang trí nhưng gần như chắc chắn phải chi. Riêng gói Đại tiệc đã gồm sẵn nhà bạt, sàn lót và máy phát; hai gói kia nhà Gấu ghi thành khoản riêng trong báo giá.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="band section" id="khao-sat">
+  <div class="wrap">
+    <div class="ask">
+      <figure class="ask-shot">
+        <img src="bacongau-img/cuoi-hoa.jpg" alt="Hoa cầm tay cô dâu" loading="lazy">
+      </figure>
+      <div>
+        <span class="kicker">Đặt lịch khảo sát</span>
+        <h2 style="font-size:clamp(28px,3.8vw,40px)">Gửi vài dòng, <i>nhà Gấu gọi lại</i></h2>
+        <p style="color:var(--ink-soft); margin-top:14px">Không cần biết chính xác muốn gì. Cứ cho ngày cưới và chỗ tổ chức, phần còn lại bàn sau.</p>
+
+        <form id="form" style="margin-top:22px" novalidate>
+          <div class="frow2">
+            <label>Tên anh chị
+              <input type="text" id="f-ten" name="ten" autocomplete="name" placeholder="Nguyễn Văn A" required>
+            </label>
+            <label>Số điện thoại
+              <input type="tel" id="f-sdt" name="sdt" autocomplete="tel" inputmode="tel" placeholder="09xx xxx xxx" required>
+            </label>
+          </div>
+          <div class="frow2">
+            <label>Ngày cưới
+              <input type="date" id="f-ngay" name="ngay">
+            </label>
+            <label>Nơi tổ chức
+              <select id="f-noi" name="noi">
+                <option value="nhahang">Nhà hàng tiệc cưới</option>
+                <option value="tainha">Tại nhà, dựng rạp</option>
+                <option value="ngoaitroi">Ngoài trời, sân vườn</option>
+                <option value="chuabiet">Chưa biết</option>
+              </select>
+            </label>
+          </div>
+          <div class="frow2">
+            <label>Số bàn dự kiến
+              <input type="number" id="f-ban" name="ban" min="1" max="200" placeholder="30">
+            </label>
+            <label>Gói quan tâm
+              <select id="f-goi" name="goi">
+                <option value="concept">Gói Concept</option>
+                <option value="trongoi" selected>Gói Trọn gói</option>
+                <option value="daitiec">Gói Đại tiệc</option>
+                <option value="chuaro">Chưa rõ</option>
+              </select>
+            </label>
+          </div>
+          <label>Ghi chú
+            <textarea id="f-ghichu" name="ghichu" placeholder="Thích tông màu nào, có yêu cầu gì riêng không…"></textarea>
+          </label>
+          <div style="display:flex; gap:12px; flex-wrap:wrap; align-items:center">
+            <button class="btn btn--solid" type="submit">Gửi yêu cầu →</button>
+
+          </div>
+        </form>
+
+        <div class="sent" id="sent" hidden></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot" id="lien-he">
+  <div class="wrap">
+    <div>
+      <div class="mark">Ba Con Gấu</div>
+      <p>Tiệm bánh ở Thủ Dầu Một. Bánh kem, bánh ngọt, bánh mì, bánh bao — và trang trí tiệc cưới trọn gói.</p>
+    </div>
+    <div>
+      <h4>Ghé tiệm</h4>
+      <ul>
+        <li>(địa chỉ ẩn trong bản thử)</li>
+        <li>Thủ Dầu Một</li>
+        <li>TP.HCM</li>
+        <li>Mỗi ngày 06:00 – 22:30</li>
+      </ul>
+    </div>
+    <div>
+      <h4>Liên hệ</h4>
+      <!-- Số điện thoại phải bấm gọi được trên điện thoại, đừng để chữ trần. -->
+      <ul class="foot-lk">
+        <li><a href="tel:039*******">039 *** ** **</a></li>
+        <li><a href="tel:038*******">038 *** ** **</a></li>
+
+        <li><a href="https://www.google.com/maps/search/tiem+banh+thu+dau+mot">Xem trên Google Maps</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="foot-end">
+    <div class="wrap">
+      <span>Tiệm Bánh Ba Con Gấu · Thủ Dầu Một</span>
+    </div>
+  </div>
+</footer>
+
+<div class="box" id="box" hidden>
+  <button class="box-bg" type="button" data-close aria-label="Đóng"></button>
+  <div class="box-in" role="dialog" aria-modal="true" aria-label="Xem ảnh lớn">
+    <button class="btn btn--cream box-x" type="button" data-close>Đóng ✕</button>
+    <img id="box-img" alt="">
+    <div class="box-cap">
+      <span>
+        <b id="box-title"></b>
+        <span id="box-kind"></span>
+      </span>
+      <span class="box-nav">
+        <button class="box-btn" type="button" id="box-prev" aria-label="Ảnh trước">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M15 4l-8 8 8 8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+        <button class="box-btn" type="button" id="box-next" aria-label="Ảnh kế">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M9 4l8 8-8 8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+      </span>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  var KINDS = {
+    nhahang:   'Nhà hàng tiệc cưới',
+    tainha:    'Tại nhà, dựng rạp',
+    ngoaitroi: 'Ngoài trời, sân vườn'
+  };
+
+  var SHOTS = [
+    {f:'cuoi-loidi',  t:'Lối đi vào lễ',        k:'nhahang'},
+    {f:'cuoi-sanh',   t:'Sảnh tiệc 50 bàn',     k:'nhahang'},
+    {f:'cuoi-banh',   t:'Bánh cưới 3 tầng',     k:'nhahang'},
+    {f:'cuoi-cong',   t:'Cổng hoa lối vào',     k:'tainha'},
+    {f:'cuoi-hoa',    t:'Hoa cầm tay cô dâu',   k:'tainha'},
+    {f:'cuoi-vuon',   t:'Sân vườn buổi tối',    k:'ngoaitroi'},
+    {f:'cuoi-vuon2',  t:'Tiệc vườn ban ngày',   k:'ngoaitroi'},
+    {f:'cuoi-ban',    t:'Bàn dài ngoài trời',   k:'ngoaitroi'}
+  ];
+
+  function src(n){ return 'bacongau-img/' + n + '.jpg'; }
+
+  /* ---- bộ lọc ---- */
+  var state = 'all';
+  var gal = document.getElementById('gal');
+  var filters = document.getElementById('filters');
+  var shown = SHOTS.slice();
+
+  function count(k){
+    return k === 'all' ? SHOTS.length : SHOTS.filter(function(s){ return s.k === k; }).length;
+  }
+  function addChip(val, label){
+    var b = document.createElement('button');
+    b.type = 'button';
+    b.className = 'chip';
+    b.setAttribute('data-val', val);
+    b.setAttribute('aria-pressed', String(state === val));
+    b.innerHTML = label + ' <span class="n">' + count(val) + '</span>';
+    filters.appendChild(b);
+  }
+  addChip('all', 'Tất cả');
+  Object.keys(KINDS).forEach(function(k){ addChip(k, KINDS[k]); });
+
+  function render(){
+    shown = state === 'all' ? SHOTS.slice() : SHOTS.filter(function(s){ return s.k === state; });
+    gal.innerHTML = shown.map(function(s, i){
+      return '<button type="button" class="shot" data-i="' + i + '">' +
+             '<img src="' + src(s.f) + '" alt="' + s.t + '" loading="lazy">' +
+             '<figcaption><span class="kind">' + KINDS[s.k] + '</span>' + s.t + '</figcaption>' +
+             '</button>';
+    }).join('');
+  }
+
+  filters.addEventListener('click', function(e){
+    var c = e.target.closest('.chip');
+    if (!c) return;
+    state = c.getAttribute('data-val');
+    Array.prototype.forEach.call(filters.querySelectorAll('.chip'), function(x){
+      x.setAttribute('aria-pressed', String(x === c));
+    });
+    render();
+  });
+
+  /* ---- xem ảnh lớn, qua lại được ---- */
+  var box = document.getElementById('box');
+  var boxImg = document.getElementById('box-img');
+  var at = 0, lastFocus = null;
+
+  function paint(){
+    var s = shown[at];
+    boxImg.src = src(s.f);
+    boxImg.alt = s.t;
+    document.getElementById('box-title').textContent = s.t;
+    document.getElementById('box-kind').textContent = KINDS[s.k] + ' · ' + (at + 1) + '/' + shown.length;
+  }
+  function openBox(i, from){
+    at = i; lastFocus = from || null;
+    paint();
+    box.hidden = false;
+    document.body.style.overflow = 'hidden';
+    document.getElementById('box-next').focus();
+  }
+  function closeBox(){
+    box.hidden = true;
+    document.body.style.overflow = '';
+    if (lastFocus) { lastFocus.focus(); lastFocus = null; }
+  }
+  function step(d){ at = (at + d + shown.length) % shown.length; paint(); }
+
+  gal.addEventListener('click', function(e){
+    var s = e.target.closest('.shot');
+    if (s) openBox(Number(s.getAttribute('data-i')), s);
+  });
+  document.getElementById('box-prev').addEventListener('click', function(){ step(-1); });
+  document.getElementById('box-next').addEventListener('click', function(){ step(1); });
+  box.addEventListener('click', function(e){ if (e.target.closest('[data-close]')) closeBox(); });
+  document.addEventListener('keydown', function(e){
+    if (box.hidden) return;
+    if (e.key === 'Escape') closeBox();
+    else if (e.key === 'ArrowLeft') step(-1);
+    else if (e.key === 'ArrowRight') step(1);
+  });
+
+  /* ---- form báo giá: trang tĩnh nên không tự gửi, chỉ dựng lại nội dung ---- */
+  var form = document.getElementById('form');
+  var sent = document.getElementById('sent');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var ten = document.getElementById('f-ten').value.trim();
+    var sdt = document.getElementById('f-sdt').value.trim();
+    if (!ten || !sdt) {
+      sent.hidden = false;
+      sent.textContent = 'Cho nhà Gấu xin tên và số điện thoại đã nhé.';
+      sent.focus && sent.focus();
+      return;
+    }
+    var noi = document.getElementById('f-noi');
+    var goi = document.getElementById('f-goi');
+    var ngay = document.getElementById('f-ngay').value;
+    var ban = document.getElementById('f-ban').value;
+    sent.hidden = false;
+    sent.innerHTML =
+      '<b>Nhắn giúp tiệm nội dung dưới đây qua Facebook hoặc gọi 039 *** ** ** nhé.</b><br>' +
+      '<b>' + ten + '</b> · ' + sdt +
+      (ngay ? ' · cưới ngày ' + ngay : '') +
+      (ban ? ' · ' + ban + ' bàn' : '') +
+      ' · ' + noi.options[noi.selectedIndex].text +
+      ' · ' + goi.options[goi.selectedIndex].text + '.';
+  });
+
+  /* ---- nav dính ---- */
+  var nav = document.getElementById('nav');
+
+  /* đo chiều cao thanh menu để trượt tới mục không bị che */
+  function setNavH(){
+    document.documentElement.style.setProperty('--navh', nav.offsetHeight + 'px');
+  }
+  setNavH();
+  window.addEventListener('resize', setNavH);
+  if (window.ResizeObserver) new ResizeObserver(setNavH).observe(nav);
+
+  /* ---- giỏ bánh để bên trang chủ, ở đây chỉ hiện số cho khách bấm về ----
+     Nút luôn hiện giống trang chủ, chỉ con số là bật tắt. Ẩn hẳn nút thì cụm
+     bên phải hẹp đi, thanh menu xê dịch, bấm qua lại hai trang nhìn thấy giật. */
+  (function(){
+    var n = 0;
+    try {
+      JSON.parse(localStorage.getItem('bacongau:gio') || '[]').forEach(function(l){
+        n += Number(l && l.n) || 0;
+      });
+    } catch (e) { n = 0; }
+    var b = document.getElementById('bag'), d = document.getElementById('bag-n');
+    b.setAttribute('aria-label', n
+      ? 'Giỏ hàng, ' + n + ' món · về trang chủ để đặt'
+      : 'Giỏ hàng · về trang chủ để đặt');
+    d.textContent = n;
+    d.hidden = !n;
+  })();
+
+  /* ---- nút ba gạch: màn hẹp thì gom menu lại cho đỡ chiếm chỗ ---- */
+  var burger = document.getElementById('burger');
+  var navMan = document.getElementById('nav-man');
+
+  /* Khoá cuộn trang nền khi menu mở — bản sao của trang chủ, ghi chú đầy đủ ở đó. */
+  function khoaCuon(bat){
+    var goc = document.documentElement;
+    if (bat) {
+      var rong = window.innerWidth - goc.clientWidth;
+      goc.style.setProperty('--thanhcuon', (rong > 0 ? rong : 0) + 'px');
+      goc.classList.add('menu-mo');
+    } else {
+      goc.classList.remove('menu-mo');
+      goc.style.removeProperty('--thanhcuon');
+    }
+  }
+
+  function setMenu(open){
+    nav.classList.toggle('is-open', open);
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    burger.setAttribute('aria-label', open ? 'Đóng menu' : 'Mở menu');
+    if (navMan) navMan.tabIndex = open ? 0 : -1;
+    khoaCuon(open);
+    setNavH();
+  }
+  if (burger) {
+    burger.addEventListener('click', function(){
+      setMenu(!nav.classList.contains('is-open'));
+    });
+    if (navMan) navMan.addEventListener('click', function(){ setMenu(false); });
+    window.addEventListener('resize', function(){
+      /* ⛔ SỐ NÀY PHẢI TRÙNG mốc `@media (max-width:1159px)` giấu menu ngang,
+         và trùng với `index.html`. Lệch là trang kẹt khoá cuộn, không báo lỗi. */
+      if (window.innerWidth > 1159 && nav.classList.contains('is-open')) setMenu(false);
+    });
+    Array.prototype.forEach.call(nav.querySelectorAll('.menu a'), function(a){
+      a.addEventListener('click', function(){ setMenu(false); });
+    });
+    document.addEventListener('keydown', function(e){
+      if (e.key === 'Escape') setMenu(false);
+    });
+  }
+
+  var sentinel = document.createElement('div');
+  sentinel.style.height = '1px';
+  nav.parentNode.insertBefore(sentinel, nav);
+  if (window.IntersectionObserver) {
+    new IntersectionObserver(function(en){
+      nav.classList.toggle('is-stuck', !en[0].isIntersecting);
+    }, { threshold: 0 }).observe(sentinel);
+  }
+
+  render();
+})();
+</script>
+
+<script>
+/* ---------- nút đổi sáng / tối ---------- */
+/* Chủ đề có BA trạng thái: chưa chọn gì thì chạy theo cài đặt của máy, hoặc người ta
+   tự chọn sáng, tự chọn tối. Bấm nút là ghi hẳn lựa chọn vào data-theme và nhớ lại,
+   nên từ đó trang không đổi theo máy nữa. */
+(function () {
+  var KEY = 'bacongau:chude';
+  var nut = document.getElementById('chude');
+  if (!nut) return;
+  var mayToi = window.matchMedia('(prefers-color-scheme:dark)');
+
+  function dangToi() {
+    var t = document.documentElement.getAttribute('data-theme');
+    if (t === 'dark') return true;
+    if (t === 'light') return false;
+    return mayToi.matches;
+  }
+  function veNhan() {
+    var chu = dangToi() ? 'Chuyển sang chế độ sáng' : 'Chuyển sang chế độ tối';
+    nut.setAttribute('aria-label', chu);
+    nut.setAttribute('title', chu);
+  }
+
+  veNhan();
+  nut.addEventListener('click', function () {
+    var moi = dangToi() ? 'light' : 'dark';
+    document.documentElement.setAttribute('data-theme', moi);
+    /* mở bằng file:// thì trình duyệt có thể chặn chỗ nhớ này — chặn cũng không sao,
+       chỉ là mở lại trang thì quay về theo máy thôi */
+    try { localStorage.setItem(KEY, moi); } catch (e) {}
+    veNhan();
+  });
+
+  /* chưa tự chọn thì máy đổi sáng/tối lúc nào, nhãn nút phải đổi theo lúc ấy */
+  if (mayToi.addEventListener) mayToi.addEventListener('change', veNhan);
+})();
+</script>
+<script>
+/* ---------- bàn phím iPhone đừng che mất ô đang gõ ---------- */
+/* Bấm sao chấm điểm xong trang tự nhảy vào ô viết nhận xét, bàn phím trượt lên chiếm
+   gần nửa màn hình. Safari có tự kéo ô vào chỗ nhìn thấy, nhưng ô nằm trong ngăn kéo
+   (ngăn kéo tự cuộn riêng, không phải cuộn cả trang) thì nó hay kéo hụt, ô dính sát
+   mép bàn phím hoặc khuất hẳn.
+   Nên kiểm lại: chờ bàn phím hiện xong — lúc ấy visualViewport co lại — rồi ĐO xem ô
+   còn nằm trong vùng thấy được không. Còn thấy thì không đụng vào, để Safari lo; khuất
+   thì mới tự kéo. Làm vậy mới không giành việc với trình duyệt, đỡ giật.
+   Chỉ chạy trên máy dùng ngón tay; bấm chuột mà trang tự nhảy thì khó chịu. */
+(function () {
+  if (!window.matchMedia || !matchMedia('(pointer:coarse)').matches) return;
+
+  var dangGo = null, hen = null;
+  var CHUA = 14;   /* chừa mép, đừng để ô dán sát bàn phím */
+
+  function laOGo(el) {
+    if (!el) return false;
+    var t = el.tagName;
+    if (t === 'TEXTAREA' || t === 'SELECT') return true;
+    if (t !== 'INPUT') return false;
+    var k = (el.type || 'text').toLowerCase();
+    /* nút tròn chọn và ô tích không gọi bàn phím lên, kéo làm gì */
+    return k !== 'radio' && k !== 'checkbox' && k !== 'button' && k !== 'submit' && k !== 'reset';
+  }
+
+  /* ô có thể nằm trong một khối tự cuộn riêng (ngăn kéo giỏ hàng) chứ không phải
+     cuộn cả trang — phải tìm đúng khối ấy mà cuộn, cuộn cả trang thì vô ích */
+  function khungCuon(el) {
+    var p = el.parentElement;
+    while (p && p !== document.body) {
+      var s = getComputedStyle(p).overflowY;
+      if ((s === 'auto' || s === 'scroll') && p.scrollHeight > p.clientHeight + 1) return p;
+      p = p.parentElement;
+    }
+    return null;
+  }
+
+  function keoVaoTam() {
+    if (!dangGo || !document.contains(dangGo)) return;
+    var vv = window.visualViewport;
+    var tren = vv ? vv.offsetTop : 0;
+    var cao  = vv ? vv.height : window.innerHeight;
+    var o = dangGo.getBoundingClientRect();
+
+    /* đang nhìn thấy đủ rồi thì thôi, không giành việc với Safari */
+    if (o.top >= tren + CHUA && o.bottom <= tren + cao - CHUA) return;
+
+    /* đặt ô vào khoảng một phần ba trên của vùng còn trống */
+    var muon = tren + Math.max(CHUA, (cao - o.height) / 3);
+    var dich = o.top - muon;
+    if (Math.abs(dich) < 2) return;
+
+    var k = khungCuon(dangGo);
+    if (k) k.scrollBy({ top: dich, behavior: 'smooth' });
+    else window.scrollBy({ top: dich, behavior: 'smooth' });
+  }
+
+  function hoanLai() { clearTimeout(hen); hen = setTimeout(keoVaoTam, 180); }
+
+  document.addEventListener('focusin', function (e) {
+    if (!laOGo(e.target)) return;
+    dangGo = e.target;
+    hoanLai();
+  });
+  document.addEventListener('focusout', function () { dangGo = null; clearTimeout(hen); });
+
+  /* bàn phím hiện/ẩn làm visualViewport đổi chiều cao — bám vào đó là đúng nhịp nhất */
+  if (window.visualViewport) {
+    window.visualViewport.addEventListener('resize', function () { if (dangGo) hoanLai(); });
+  }
+})();
+</script>
+<script>
+/* ---------- HIỆN DẦN KHI CUỘN TỚI ---------- */
+/* Cùng cách làm với trang chủ, xem chú thích đầy đủ ở index.html.
+   Điểm cốt yếu: lớp `co-hieu-ung` — thứ bật mọi luật ẩn trong CSS — do chính đoạn này
+   gắn vào. Không JS, trình duyệt cũ, hay máy xin giảm chuyển động ⇒ không gắn ⇒ trang
+   hiện đủ y như không có gì. Nội dung không bao giờ được phụ thuộc vào hiệu ứng. */
+(function () {
+  var html = document.documentElement;
+  var xinBot = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (xinBot || !('IntersectionObserver' in window)) return;
+
+  var CHON = [
+    '.sec-head',
+    '.places > .place',
+    '.items > .cell',
+    '.plans > .plan',
+    '.steps > .step',
+    '.gal > .shot',
+    '.notes > .noteb',
+    '.ask > *',
+    '.foot .wrap > *'
+  ];
+
+  var ds = [];
+  CHON.forEach(function (c) {
+    Array.prototype.forEach.call(document.querySelectorAll(c), function (e) {
+      /* bỏ qua thẻ đang không có chỗ đứng trên trang (đang bị ẩn, hoặc ẩn ở cỡ màn
+         này): gán dấu ẩn cho chúng là liều, lỡ sau đó bật lên lúc khách đã cuộn qua
+         thì không còn lần "đi vào tầm mắt" nào nữa, thẻ nằm đó mà trong suốt luôn */
+      if (!e.getClientRects().length) return;
+      if (ds.indexOf(e) < 0) ds.push(e);
+    });
+  });
+  if (!ds.length) return;
+
+  html.classList.add('co-hieu-ung');
+
+  var theoDoi = new IntersectionObserver(function (vao) {
+    var dot = vao.filter(function (x) { return x.isIntersecting; });
+    dot.sort(function (a, b) { return a.boundingClientRect.top - b.boundingClientRect.top; });
+    dot.forEach(function (x, i) {
+      var e = x.target;
+      e.style.transitionDelay = (Math.min(i, 5) * 70) + 'ms';
+      e.classList.add('hien');
+      theoDoi.unobserve(e);
+      /* hiện xong gỡ hẳn dấu đi, không thì transform của luật hiện dần đè mất mấy
+         cú nhô lên / phóng ảnh khi rê chuột */
+      setTimeout(function () {
+        e.removeAttribute('data-vao');
+        e.classList.remove('hien');
+        e.style.transitionDelay = '';
+      }, 1100);
+    });
+  }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+
+  ds.forEach(function (e) { e.setAttribute('data-vao', ''); });
+  void document.body.offsetWidth;   /* ép vẽ trạng thái ẩn trước, không thì nuốt mất cú chuyển */
+  ds.forEach(function (e) { theoDoi.observe(e); });
+})();
+</script>
+<button class="lendau" type="button" id="lendau" aria-label="Về đầu trang">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 19V6M6 12l6-6 6 6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+</button>
+<script>
+/* Nút về đầu trang. Chỉ hiện sau khi đã cuộn qua MỘT MÀN RƯỠI: hiện sớm hơn thì
+   nó ngồi đè lên nội dung ngay lúc khách còn đang đọc phần đầu, mà lúc đó đầu
+   trang vẫn còn trong tầm vuốt. Mốc tính theo chiều cao màn chứ không phải một
+   con số cứng, để điện thoại và máy tính đều hợp lý. */
+(function(){
+  var nut = document.getElementById('lendau');
+  if (!nut) return;
+  var moc = 0;
+  function doMoc(){ moc = Math.round(window.innerHeight * 1.5); }
+  function xem(){ nut.classList.toggle('hien', (window.scrollY || window.pageYOffset || 0) > moc); }
+  doMoc(); xem();
+  window.addEventListener('resize', function(){ doMoc(); xem(); });
+  window.addEventListener('scroll', xem, { passive: true });
+  nut.addEventListener('click', function(){
+    /* `co-hieu-ung` là cờ chung của trang: máy nào xin bớt chuyển động thì nhảy
+       thẳng lên đầu, không cuộn mượt. */
+    var muot = document.documentElement.classList.contains('co-hieu-ung');
+    try { window.scrollTo({ top: 0, behavior: muot ? 'smooth' : 'auto' }); }
+    catch (e) { window.scrollTo(0, 0); }
+  });
+})();
+</script>
+</body>
+</html>

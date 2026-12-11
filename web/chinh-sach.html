@@ -1,0 +1,335 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Chính sách bảo mật · Ba Con Gấu</title>
+
+<meta name="description" content="Trang này thu những gì, cất ở đâu, gửi đi đâu và anh chị xoá bằng cách nào.">
+<meta name="author" content="Tiệm Bánh Ba Con Gấu">
+<meta name="robots" content="noindex">
+
+<meta name="theme-color" content="#F7F2E9" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#1E1611" media="(prefers-color-scheme: dark)">
+
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 120'%3E%3Crect width='120' height='120' rx='26' fill='%23F7F2E9'/%3E%3Cg fill='none' stroke='%238F5430' stroke-width='6'%3E%3Ccircle cx='28' cy='32' r='14'/%3E%3Ccircle cx='92' cy='32' r='14'/%3E%3Ccircle cx='60' cy='64' r='37'/%3E%3C/g%3E%3Cellipse cx='60' cy='79' rx='18' ry='13' fill='none' stroke='%238F5430' stroke-width='5'/%3E%3Cg fill='%238F5430'%3E%3Ccircle cx='47' cy='58' r='4'/%3E%3Ccircle cx='73' cy='58' r='4'/%3E%3Cellipse cx='60' cy='71' rx='6' ry='4.2'/%3E%3C/g%3E%3C/svg%3E">
+<link rel="apple-touch-icon" href="bacongau-img/icon-180.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600&family=Lora:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@400;500;600&display=swap">
+
+<style>
+/* ══════════════════════════════════════════════════════════════
+   CHÍNH SÁCH BẢO MẬT
+   Biến màu + font chép y từ `index.html` để hai trang cùng một tông,
+   và để chế độ tối tự ăn theo mà không phải sửa gì thêm.
+   ⛔ ĐỪNG viết thêm câu nào hứa những thứ trang KHÔNG làm. Mỗi dòng
+      trong trang này đều đối chiếu được với mã trong `index.html`.
+   ══════════════════════════════════════════════════════════════ */
+:root{
+  --ms-nhanh:.17s;
+  --nhip-muot:cubic-bezier(.4,0,.2,1);
+
+  --cream:#F7F2E9;
+  --cream-2:#EFE6D7;
+  --card:#FFFFFF;
+  --line:#E3D8C6;
+  --ink:#2E2017;
+  --ink-soft:#6B5A4C;
+  --accent:#8F5430;
+  --accent-soft:#EDDED0;
+  --heart:#B33B35;
+  --xanh:#3C6349;
+  --shadow:rgba(46,32,23,.09);
+  --radius:14px;
+  --font-display:"Playfair Display","Times New Roman",serif;
+  --font-body:"Lora","Times New Roman",serif;
+  --font-num:"Inter","Segoe UI",Roboto,system-ui,-apple-system,sans-serif;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --cream:#1E1611; --cream-2:#271D17; --card:#2B211A;
+    --line:#443529; --ink:#F3EADC; --ink-soft:#BBA791; --accent:#D89560;
+    --accent-soft:#4A3626; --heart:#E8706A; --xanh:#7FBF93;
+    --shadow:rgba(0,0,0,.5); color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --cream:#1E1611; --cream-2:#271D17; --card:#2B211A;
+  --line:#443529; --ink:#F3EADC; --ink-soft:#BBA791; --accent:#D89560;
+  --accent-soft:#4A3626; --heart:#E8706A; --xanh:#7FBF93;
+  --shadow:rgba(0,0,0,.5); color-scheme:dark;
+}
+
+*{box-sizing:border-box}
+body{margin:0; background:var(--cream); color:var(--ink);
+     font-family:var(--font-body); font-size:18px; line-height:1.75}
+h1,h2,h3{font-family:var(--font-display); line-height:1.2; text-wrap:balance;
+         margin:0; font-weight:500}
+p{margin:0}
+img,svg{max-width:100%}
+a{color:var(--accent)}
+a:hover{color:var(--ink)}
+
+.wrap{width:100%; max-width:760px; margin-inline:auto;
+      padding-left:max(16px,env(safe-area-inset-left,0px));
+      padding-right:max(16px,env(safe-area-inset-right,0px))}
+
+/* ---- thanh trên ---- */
+.nav{position:sticky; top:0; z-index:9; background:var(--cream);
+     border-bottom:1px solid var(--line);
+     padding-block:12px; padding-top:max(12px,env(safe-area-inset-top,0px))}
+.nav .wrap{display:flex; align-items:center; gap:14px; justify-content:space-between}
+.logo{display:flex; align-items:center; gap:10px; text-decoration:none;
+      color:var(--ink); min-width:0}
+.logo svg{width:34px; height:34px; flex:0 0 auto; color:var(--accent)}
+.logo b{font-family:var(--font-display); font-size:20px; font-weight:600;
+        white-space:nowrap}
+.ve{font-size:15.5px; text-decoration:none; color:var(--ink-soft);
+    white-space:nowrap; display:inline-flex; align-items:center;
+    min-height:44px; padding-inline:4px;
+    transition:color var(--ms-nhanh) var(--nhip-muot)}
+.ve:hover{color:var(--accent)}
+
+/* ---- đầu trang ---- */
+.dau{padding-block:40px 18px}
+.dau h1{font-size:clamp(32px,6vw,46px)}
+.ngay{margin-top:12px; font-family:var(--font-num); font-size:14.5px;
+      letter-spacing:.1em; text-transform:uppercase; color:var(--ink-soft)}
+
+/* ---- hộp nhấn mạnh ở đầu ---- */
+.luuy{margin-block:26px; padding:18px 20px; border-radius:var(--radius);
+      background:var(--accent-soft); border:1px solid var(--line);
+      display:grid; gap:10px}
+.luuy b{font-family:var(--font-display); font-size:21px; font-weight:600}
+.luuy p{font-size:17px}
+
+/* ---- các mục ---- */
+section{padding-block:22px; border-top:1px solid var(--line)}
+section:first-of-type{border-top:0}
+section h2{font-size:clamp(23px,4vw,28px); margin-bottom:12px}
+section h3{font-size:18.5px; margin-block:18px 6px; font-weight:600}
+section p + p{margin-top:12px}
+ul{margin:12px 0 0; padding-left:22px}
+li{margin-bottom:7px}
+li::marker{color:var(--accent)}
+
+/* ---- bảng ---- */
+.bang-ngoai{overflow-x:auto; margin-top:16px;
+            border:1px solid var(--line); border-radius:var(--radius)}
+/* min-width vừa đủ để hai cột không bị bóp, nhưng vẫn LỌT màn 375px
+   (khung trong còn ~343px) — để khách khỏi phải kéo ngang mới đọc được cột thứ hai.
+   Hẹp hơn nữa thì `.bang-ngoai` có `overflow-x:auto` đỡ, không vỡ trang. */
+table{width:100%; border-collapse:collapse; font-size:16.5px; min-width:300px}
+th,td{text-align:left; padding:11px 12px; border-bottom:1px solid var(--line);
+      vertical-align:top}
+td:first-child{white-space:nowrap}
+th{background:var(--cream-2); font-family:var(--font-num); font-weight:600;
+   font-size:14.5px; letter-spacing:.07em; text-transform:uppercase;
+   color:var(--ink-soft)}
+tr:last-child td{border-bottom:0}
+code{font-family:var(--font-num); font-size:15px; background:var(--cream-2);
+     padding:2px 6px; border-radius:6px; color:var(--accent);
+     overflow-wrap:anywhere}
+
+.khong{color:var(--xanh); font-weight:600}
+
+/* ---- chân trang ---- */
+footer{margin-top:34px; border-top:1px solid var(--line);
+       background:var(--cream-2);
+       padding-block:26px;
+       padding-bottom:max(26px,env(safe-area-inset-bottom,0px))}
+footer p{font-size:15.5px; color:var(--ink-soft)}
+footer p + p{margin-top:8px}
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="logo" href="index.html">
+      <svg viewBox="0 0 120 120" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="6">
+        <circle cx="28" cy="32" r="14"/><circle cx="92" cy="32" r="14"/>
+        <circle cx="60" cy="64" r="37"/>
+        <ellipse cx="60" cy="79" rx="18" ry="13" stroke-width="5"/>
+        <circle cx="47" cy="58" r="4" fill="currentColor" stroke="none"/>
+        <circle cx="73" cy="58" r="4" fill="currentColor" stroke="none"/>
+      </svg>
+      <b>Ba Con Gấu</b>
+    </a>
+    <a class="ve" href="index.html">← Về trang chủ</a>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <div class="dau">
+    <h1>Chính sách bảo mật</h1>
+    <p class="ngay">Cập nhật 03 · 12 · 2026</p>
+  </div>
+
+  <!-- ⛔ ĐỪNG XOÁ HỘP NÀY. Trang mang tên một tiệm có thật nhưng đơn KHÔNG về
+       tới tiệm. Bỏ đoạn này đi là để người đọc hiểu nhầm. -->
+  <div class="luuy">
+    <b>Đọc giúp một đoạn này trước ạ</b>
+    <p>Đây là <strong>bản dựng thử</strong> của một trang web bán bánh, làm để học và để
+      giới thiệu. Trang <strong>chưa phải trang chính thức của tiệm</strong>, và
+      <strong>đơn đặt trên đây không về tới tiệm</strong>. Anh chị muốn đặt bánh thật thì
+      liên hệ thẳng với tiệm ạ.</p>
+  </div>
+
+  <section>
+    <h2>Nói ngắn gọn</h2>
+    <ul>
+      <li>Trang <span class="khong">không</span> có quảng cáo, <span class="khong">không</span> gắn công cụ theo dõi, <span class="khong">không</span> dùng cookie.</li>
+      <li>Những gì anh chị nhập vào <strong>nằm lại trong trình duyệt của chính máy anh chị</strong>.</li>
+      <li>Trang <span class="khong">không</span> bán, <span class="khong">không</span> trao đổi, <span class="khong">không</span> chia sẻ dữ liệu của anh chị cho ai.</li>
+      <li>Muốn xoá hết thì bấm vài nút trong trang là sạch, không cần xin phép ai.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Trang thu những gì</h2>
+
+    <h3>Khi anh chị đặt bánh</h3>
+    <p>Biểu mẫu đặt bánh hỏi: tên người nhận, số điện thoại, địa chỉ giao (nếu chọn giao
+      tận nhà), ngày và khung giờ nhận, lời nhắn cho tiệm, và cách trả tiền.</p>
+    <p>Anh chị tự điền, trang không lấy gì thêm ngoài mấy ô đó.</p>
+
+    <h3>Khi anh chị bấm “Đăng nhập bằng Google”</h3>
+    <p>Google đưa cho trang ba thứ: <strong>tên hiển thị</strong>,
+      <strong>địa chỉ email</strong> và <strong>ảnh đại diện</strong> của tài khoản đó.</p>
+    <p>Trang <span class="khong">không</span> nhìn thấy mật khẩu của anh chị, <span class="khong">không</span> đọc được Gmail, Drive, danh bạ hay bất cứ thứ gì khác
+      trong tài khoản Google. Đăng nhập là tuỳ anh chị — không đăng nhập thì vẫn xem và
+      đặt bánh bình thường.</p>
+    <p>Trang dùng ba thứ đó để chào đúng tên và điền sẵn ô tên cho đỡ phải gõ lại.</p>
+  </section>
+
+  <section>
+    <h2>Những thứ đó đi đâu</h2>
+    <p><strong>Hiện tại: không đi đâu cả.</strong> Ô nhận đơn tự động đang để trống, nên
+      đơn anh chị bấm gửi <strong>không chạy về tiệm</strong>, cũng không chạy về máy chủ
+      nào khác. Màn hình cuối sau khi đặt nói đúng điều này chứ không giả vờ là đã nhận.</p>
+    <p>Tên, email và ảnh lấy từ Google cũng vậy — chỉ nằm trong trình duyệt của máy anh chị.
+      <strong>Người làm trang này không nhận được, không nhìn thấy.</strong></p>
+    <p>Sau này nếu tiệm dùng thật và bật đường nhận đơn, thì <em>nội dung đơn hàng</em>
+      sẽ được gửi tới tiệm để tiệm làm bánh và giao. Lúc đó trang này sẽ được sửa lại
+      cho đúng, và anh chị sẽ thấy ngày cập nhật ở đầu trang đổi theo.</p>
+  </section>
+
+  <section>
+    <h2>Cất ở đâu</h2>
+    <p>Trang dùng <strong>bộ nhớ của trình duyệt</strong> trên máy anh chị. Không phải cookie,
+      và nó không tự gửi đi đâu khi anh chị mở trang khác. Có đúng sáu chỗ:</p>
+
+    <div class="bang-ngoai">
+      <table>
+        <thead>
+          <tr><th>Tên</th><th>Giữ cái gì</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><code>bacongau:gio</code></td><td>Giỏ bánh đang chọn</td></tr>
+          <tr><td><code>bacongau:donhang</code></td><td>Những đơn đã bấm đặt trên máy này</td></tr>
+          <tr><td><code>bacongau:tym</code></td><td>Mấy chiếc bánh anh chị bấm tym</td></tr>
+          <tr><td><code>bacongau:danhgia</code></td><td>Đánh giá anh chị viết</td></tr>
+          <tr><td><code>bacongau:taikhoan</code></td><td>Tên, email, ảnh lấy từ Google</td></tr>
+          <tr><td><code>bacongau:chude</code></td><td>Anh chị chọn nền sáng hay nền tối</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <p style="margin-top:16px">Vì cất trong máy nên nó <strong>không theo anh chị sang máy
+      khác hay điện thoại khác</strong>. Đổi máy là bắt đầu lại từ trống. Đăng nhập Google
+      cũng không chuyển được nó đi, vì trang không có máy chủ nào giữ hộ.</p>
+  </section>
+
+  <section>
+    <h2>Xoá đi bằng cách nào</h2>
+    <ul>
+      <li>Thoát tài khoản Google: mở <strong>Đơn đã đặt</strong> rồi bấm
+        <strong>Thoát tài khoản</strong>. Tên, email và ảnh bị xoá khỏi máy ngay lúc đó.</li>
+      <li>Xoá lịch sử đơn: cũng trong <strong>Đơn đã đặt</strong>, bấm
+        <strong>Xoá hết lịch sử</strong>.</li>
+      <li>Xoá sạch mọi thứ: xoá dữ liệu trang web của trình duyệt cho tên miền này. Sau đó
+        trang trắng trơn như lần đầu ghé.</li>
+    </ul>
+    <p style="margin-top:14px">Anh chị cũng có thể gỡ quyền của trang khỏi tài khoản Google
+      bất cứ lúc nào ở <a href="https://myaccount.google.com/connections" target="_blank" rel="noopener">trang quản lý tài khoản Google</a>.</p>
+  </section>
+
+  <section>
+    <h2>Trang có theo dõi anh chị không</h2>
+    <p><strong>Không.</strong> Trang không gắn Google Analytics, không gắn mã theo dõi của
+      Facebook, không bản đồ nhiệt, không cookie quảng cáo, và không đếm lượt ghé của từng
+      người. Mở mã nguồn trang ra tìm cũng không có.</p>
+  </section>
+
+  <section>
+    <h2>Trang gọi ra ngoài những đâu</h2>
+    <p>Trình duyệt của anh chị có liên lạc với vài nơi khác để trang hiển thị được. Mỗi nơi
+      đương nhiên biết được địa chỉ IP của anh chị, như mọi trang web khác:</p>
+
+    <div class="bang-ngoai">
+      <table>
+        <thead>
+          <tr><th>Nơi</th><th>Để làm gì</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><code>fonts.googleapis.com</code><br><code>fonts.gstatic.com</code></td>
+              <td>Tải phông chữ của trang</td></tr>
+          <tr><td><code>accounts.google.com</code></td>
+              <td>Chỉ khi anh chị bấm đăng nhập. Đây là của Google, theo chính sách của Google</td></tr>
+          <tr><td><code>img.vietqr.io</code></td>
+              <td>Vẽ mã QR chuyển khoản. Chỉ gọi khi anh chị chọn trả bằng chuyển khoản</td></tr>
+          <tr><td>Cloudflare Pages</td>
+              <td>Nơi đặt trang này</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <p style="margin-top:16px">Ngoài ra trang có vài đường dẫn sang Google Maps và Zalo.
+      Anh chị bấm vào thì mới rời trang, không bấm thì không có gì xảy ra.</p>
+  </section>
+
+  <section>
+    <h2>Trẻ em</h2>
+    <p>Trang không làm cho trẻ em và không cố ý thu thập thông tin của trẻ em.</p>
+  </section>
+
+  <section>
+    <h2>Chính sách này đổi thì sao</h2>
+    <p>Sửa gì thì ngày ở đầu trang đổi theo. Trang không có chỗ gửi thông báo cho ai, nên
+      anh chị ghé lại xem ngày là biết.</p>
+  </section>
+
+  <section>
+    <h2>Hỏi han, khiếu nại</h2>
+    <!-- Đây cũng chính là `User support email` đã khai bên Google, nên bảng đồng ý
+         của Google vốn đã hiện mail này cho người đăng nhập rồi.
+         ⛔ Google ĐÒI trang này phải có chỗ liên hệ mới cho `Publish app` — đừng bỏ trống. -->
+    <p>Anh chị muốn hỏi, muốn xem mình có dữ liệu gì, hay muốn yêu cầu xoá, nhắn giúp tới:
+      <a href="mailto:zomboid0307@gmail.com">zomboid0307@gmail.com</a></p>
+    <p>Trang này do một cá nhân dựng để học, không phải sản phẩm của một công ty.</p>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <p><strong>Tiệm Bánh Ba Con Gấu</strong> · Thủ Dầu Một</p>
+    <p>Bản dựng thử. Đơn đặt trên trang này không về tới tiệm.</p>
+    <p><a href="index.html">Về trang chủ</a></p>
+  </div>
+</footer>
+
+<script>
+/* Theo đúng lựa chọn sáng/tối khách đã chọn ở trang chủ. Cùng khoá
+   `bacongau:chude` nên hai trang không đá nhau. */
+try{
+  var t = localStorage.getItem('bacongau:chude');
+  if (t === 'dark' || t === 'light') document.documentElement.setAttribute('data-theme', t);
+}catch(e){}
+</script>
+
+</body>
+</html>
