@@ -52,8 +52,20 @@ npm install
 npx playwright test
 ```
 
-Mặc định chạy trên bản đang sống. Muốn chạy trên bản ở máy thì mở một máy chủ tĩnh
-ở `web/` rồi đặt `DIA_CHI=http://localhost:8080`.
+Chỉ vậy thôi — Playwright tự bật một máy chủ tĩnh ở `web/`, chạy test, rồi tự tắt.
+Nó test đúng mã trong kho này, không phải bản đang chạy trên mạng.
+
+Muốn test bản trên mạng thì đặt thêm biến `DIA_CHI`:
+
+```bash
+DIA_CHI=https://hoagtan-bacongau.pages.dev npx playwright test
+```
+
+### Chạy tự động
+
+Mỗi lần đẩy mã lên `main` hoặc mở pull request, **GitHub Actions chạy lại cả 17 test**
+trên Ubuntu — xem `.github/workflows/kiem-thu.yml`. Test đỏ thì báo cáo kèm ảnh chụp
+và video được giữ lại 14 ngày trong phần Artifacts của lần chạy đó.
 
 ---
 

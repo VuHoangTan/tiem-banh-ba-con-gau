@@ -1,15 +1,13 @@
 {
-  "name": "test",
+  "name": "bacongau-test",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
-  "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
-  },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
+  "private": true,
+  "description": "Bộ kiểm thử tự động cho web Tiệm Bánh Ba Con Gấu",
   "type": "commonjs",
+  "scripts": {
+    "test": "playwright test",
+    "bao-cao": "playwright show-report bao-cao"
+  },
   "devDependencies": {
     "@playwright/test": "^1.66.0"
   }
