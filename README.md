@@ -1,5 +1,7 @@
 # Tiệm Bánh Ba Con Gấu — trang web + bộ kiểm thử tự động
 
+[![Kiểm thử tự động](https://github.com/VuHoangTan/tiem-banh-ba-con-gau/actions/workflows/kiem-thu.yml/badge.svg)](https://github.com/VuHoangTan/tiem-banh-ba-con-gau/actions/workflows/kiem-thu.yml)
+
 Trang đặt bánh cho một tiệm bánh ở Thủ Dầu Một, tự dựng từ đầu, kèm **17 test Playwright**
 do chính mình viết để canh nó.
 
